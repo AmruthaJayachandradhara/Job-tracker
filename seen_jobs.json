@@ -57109,5 +57109,13 @@
     "location": "New York, NY",
     "filter_reason": "no seniority indicator \u2014 included by default",
     "first_seen": "2026-11-28T02:22:34.168445"
+  },
+  "c63a484b11b0d473078e80d60921bcd9": {
+    "company": "Databricks",
+    "title": "Software Engineer (Infrastructure)",
+    "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8829029002",
+    "location": "Bengaluru, India",
+    "filter_reason": "no seniority indicator \u2014 included by default",
+    "first_seen": "2026-11-29T08:07:56.010848"
   }
 }
