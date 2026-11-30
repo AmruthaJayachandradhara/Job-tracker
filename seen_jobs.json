@@ -57125,5 +57125,109 @@
     "location": "Tokyo, Japan",
     "filter_reason": "no seniority indicator \u2014 included by default",
     "first_seen": "2026-11-30T05:05:59.680566"
+  },
+  "8282acdb43fd9070b69605f61e223c4a": {
+    "company": "Profound",
+    "title": "Technical Operations Engineer",
+    "url": "https://jobs.ashbyhq.com/Profound/569a874c-c6a9-4d78-beb6-3f4818d24dd7",
+    "location": "San Francisco, California",
+    "filter_reason": "no seniority indicator \u2014 included by default",
+    "first_seen": "2026-11-30T17:46:06.718952"
+  },
+  "b7f9460a072e5923fd59277b8be182d5": {
+    "company": "Profound",
+    "title": "Data Sourcing Specialist",
+    "url": "https://jobs.ashbyhq.com/Profound/1f9e1d99-1d92-4cf2-bfed-45829b7595c7",
+    "location": "New York, New York",
+    "filter_reason": "no seniority indicator \u2014 included by default",
+    "first_seen": "2026-11-30T17:46:06.719080"
+  },
+  "bd6a269e3fe283827502e5554566a3a1": {
+    "company": "Profound",
+    "title": "Data Operations",
+    "url": "https://jobs.ashbyhq.com/Profound/a761d24d-9141-4a2a-9894-cf91d00c153f",
+    "location": "New York, New York",
+    "filter_reason": "no seniority indicator \u2014 included by default",
+    "first_seen": "2026-11-30T17:46:06.719261"
+  },
+  "57e22b77b8d5f7976717303a52942ebb": {
+    "company": "Databricks",
+    "title": "Deployment Strategist, FDE",
+    "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8922947002",
+    "location": "Tokyo, Japan",
+    "filter_reason": "no seniority indicator \u2014 included by default",
+    "first_seen": "2026-11-30T17:46:18.420322"
+  },
+  "b4522367b3a681aec0561193dabcd29c": {
+    "company": "Databricks",
+    "title": "Enterprise Account Executive - Financial Services",
+    "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8903962002",
+    "location": "Toronto, Canada",
+    "filter_reason": "no seniority indicator \u2014 included by default",
+    "first_seen": "2026-11-30T17:46:18.420687"
+  },
+  "4fd6eea83b980d4d27bafef221b211fa": {
+    "company": "Dialpad",
+    "title": "Sales Account Executive I, SB",
+    "url": "https://job-boards.greenhouse.io/dialpad/jobs/8944885002",
+    "location": "Pasig City, Metro Manila, Philippines",
+    "filter_reason": "no seniority indicator \u2014 included by default",
+    "first_seen": "2026-11-30T17:46:22.972131"
+  },
+  "2614468f0ecef365cc14f34fa924401a": {
+    "company": "EarnIn",
+    "title": "Marketing Engineer Contractor",
+    "url": "https://job-boards.greenhouse.io/earnin/jobs/8412551",
+    "location": "Bengaluru, India",
+    "filter_reason": "no seniority indicator \u2014 included by default",
+    "first_seen": "2026-11-30T17:46:32.748150"
+  },
+  "f1341297ea8c73feb0a19d700c1a4fb5": {
+    "company": "Stripe",
+    "title": "Account Executive, Enterprise, Irish Market ",
+    "url": "https://stripe.com/jobs/search?gh_jid=8420599",
+    "location": "Dublin",
+    "filter_reason": "no seniority indicator \u2014 included by default",
+    "first_seen": "2026-11-30T17:46:34.502051"
+  },
+  "584623ccc885f40c7aac4c57cddf6bb6": {
+    "company": "Stripe",
+    "title": "Account Executive , New Business - Italy ",
+    "url": "https://stripe.com/jobs/search?gh_jid=8421102",
+    "location": "Milan, Italy ",
+    "filter_reason": "no seniority indicator \u2014 included by default",
+    "first_seen": "2026-11-30T17:46:34.502173"
+  },
+  "5f5e4f1282aba7e28d4ba94e97990c34": {
+    "company": "Stripe",
+    "title": "Customer Success Advisor",
+    "url": "https://stripe.com/jobs/search?gh_jid=8404140",
+    "location": "Dublin",
+    "filter_reason": "no seniority indicator \u2014 included by default",
+    "first_seen": "2026-11-30T17:46:34.503045"
+  },
+  "0311e995d12e610df38e5da8fff98c31": {
+    "company": "Stripe",
+    "title": "Integration Reliability Engineer, Payment Intelligence",
+    "url": "https://stripe.com/jobs/search?gh_jid=8429801",
+    "location": "Toronto",
+    "filter_reason": "no seniority indicator \u2014 included by default",
+    "first_seen": "2026-11-30T17:46:34.504058"
+  },
+  "6b5e191c4c525d00a52da2e628c78ece": {
+    "company": "Stripe",
+    "title": "Legal Entity Controller",
+    "url": "https://stripe.com/jobs/search?gh_jid=8364864",
+    "location": "Bangalore",
+    "filter_reason": "no seniority indicator \u2014 included by default",
+    "first_seen": "2026-11-30T17:46:34.504141"
+  },
+  "6e9043e71d54a9d2102a14e52d1db7bf": {
+    "company": "Stripe",
+    "title": "Payments Fraud Investigator",
+    "url": "https://stripe.com/jobs/search?gh_jid=8329721",
+    "location": "Dublin",
+    "filter_reason": "no seniority indicator \u2014 included by default",
+    "first_seen": "2026-11-30T17:46:34.504474"
   }
 }
