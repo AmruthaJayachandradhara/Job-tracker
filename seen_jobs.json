@@ -57229,5 +57229,101 @@
     "location": "Dublin",
     "filter_reason": "no seniority indicator \u2014 included by default",
     "first_seen": "2026-11-30T17:46:34.504474"
+  },
+  "56341bbf18c7609bb2df06e04ca25983": {
+    "company": "Cape",
+    "title": "Technical Sourcer",
+    "url": "https://jobs.ashbyhq.com/Cape/d25f8991-af31-4efd-9ac0-b9bf6783b432",
+    "location": "Hybrid: New York, NY",
+    "filter_reason": "no seniority indicator \u2014 included by default",
+    "first_seen": "2026-12-01T08:06:17.964852"
+  },
+  "9eafeabc4b653842034bdaf58aa213ed": {
+    "company": "Juicebox",
+    "title": "Commercial Counsel",
+    "url": "https://jobs.ashbyhq.com/Juicebox/226a9de0-511d-4af7-a672-706303f1851d",
+    "location": "San Francisco",
+    "filter_reason": "no seniority indicator \u2014 included by default",
+    "first_seen": "2026-12-01T08:06:36.400460"
+  },
+  "d662515f080d22f3e7c40fbe52a68060": {
+    "company": "Databricks",
+    "title": "Named Core Account Executive-Automotive",
+    "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8899912002",
+    "location": "Atlanta, Georgia; Detroit, Michigan",
+    "filter_reason": "no seniority indicator \u2014 included by default",
+    "first_seen": "2026-12-01T08:06:40.910645"
+  },
+  "feb88f32719054cb670979e9d8c8ddbf": {
+    "company": "Databricks",
+    "title": "Strategic Enterprise Account Executive - Financial Services",
+    "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8920452002",
+    "location": "Northeast - United States; Remote - Massachusetts; Remote - New York",
+    "filter_reason": "no seniority indicator \u2014 included by default",
+    "first_seen": "2026-12-01T08:06:40.916192"
+  },
+  "b39e294c57d128a87be598de0787b076": {
+    "company": "GitLab",
+    "title": "Intermediate Backend Engineer, Abuse Engineering",
+    "url": "https://job-boards.greenhouse.io/gitlab/jobs/8950620002",
+    "location": "Remote, Canada",
+    "filter_reason": "no seniority indicator \u2014 included by default",
+    "first_seen": "2026-12-01T08:06:46.923911"
+  },
+  "f35486ec9c599db92ef623c1bfc5c654": {
+    "company": "GitLab",
+    "title": "New Business Account Executive - DoW",
+    "url": "https://job-boards.greenhouse.io/gitlab/jobs/8950024002",
+    "location": "Remote, United States",
+    "filter_reason": "no seniority indicator \u2014 included by default",
+    "first_seen": "2026-12-01T08:06:46.924067"
+  },
+  "2ba6f0af27e2c7d5b330a2f4f48e1d06": {
+    "company": "Replit",
+    "title": "VP, Communications",
+    "url": "https://jobs.ashbyhq.com/replit/52bb2b5e-18b9-45bf-99a9-43310f556cf6",
+    "location": "Foster City, CA",
+    "filter_reason": "no seniority indicator \u2014 included by default",
+    "first_seen": "2026-12-01T08:06:47.479487"
+  },
+  "8ebb8c5d2612ed676a62b7099bc9e633": {
+    "company": "Replit",
+    "title": "Account Executive (Japan)",
+    "url": "https://jobs.ashbyhq.com/replit/57e21e51-3724-45d1-ba8b-2dd0be3b80eb",
+    "location": "Hybrid - Japan",
+    "filter_reason": "no seniority indicator \u2014 included by default",
+    "first_seen": "2026-12-01T08:06:47.479690"
+  },
+  "6480ac35439855030a3ae1bffbf2967b": {
+    "company": "Affirm",
+    "title": "Client Success Specialist II",
+    "url": "https://job-boards.greenhouse.io/affirm/jobs/8219412003",
+    "location": "Remote US",
+    "filter_reason": "no seniority indicator \u2014 included by default",
+    "first_seen": "2026-12-01T08:06:57.351361"
+  },
+  "0b56da57cc23f7b364c5ac85e4039f12": {
+    "company": "Stripe",
+    "title": "Analytics Engineer",
+    "url": "https://stripe.com/jobs/search?gh_jid=8430938",
+    "location": "New York or San Francisco",
+    "filter_reason": "no seniority indicator \u2014 included by default",
+    "first_seen": "2026-12-01T08:06:58.420548"
+  },
+  "98069e854a3d707e93bc12c4b915cb51": {
+    "company": "Stripe",
+    "title": "Recruiting Scheduler",
+    "url": "https://stripe.com/jobs/search?gh_jid=8301264",
+    "location": "Singapore",
+    "filter_reason": "no seniority indicator \u2014 included by default",
+    "first_seen": "2026-12-01T08:06:58.423522"
+  },
+  "d1dc73c3a2fdf350920ae3f627a79954": {
+    "company": "Gusto",
+    "title": "Software Engineer Internship (Summer 2027)",
+    "url": "https://job-boards.greenhouse.io/gusto/jobs/8415853",
+    "location": "New York, NY - Hybrid; San Francisco, CA - Hybrid",
+    "filter_reason": "title match: 'intern'",
+    "first_seen": "2026-12-01T08:06:59.145730"
   }
 }
