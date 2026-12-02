@@ -57325,5 +57325,197 @@
     "location": "New York, NY - Hybrid; San Francisco, CA - Hybrid",
     "filter_reason": "title match: 'intern'",
     "first_seen": "2026-12-01T08:06:59.145730"
+  },
+  "4e760379637572c747564207e3c41a7c": {
+    "company": "Paraform",
+    "title": "GTM Recruiter",
+    "url": "https://jobs.ashbyhq.com/paraform/5dd159f2-e3a2-4be6-8747-5e427112efea",
+    "location": "San Francisco",
+    "filter_reason": "no seniority indicator \u2014 included by default",
+    "first_seen": "2026-12-02T06:18:07.129849"
+  },
+  "8ef0923581dc1514b45f9665cfc21d01": {
+    "company": "Databricks",
+    "title": "Named Core Account Executive- Oil & Gas",
+    "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8929384002",
+    "location": "Austin, Texas; Dallas, Texas; Denver, Colorado; Houston, Texas; United States",
+    "filter_reason": "no seniority indicator \u2014 included by default",
+    "first_seen": "2026-12-02T06:18:30.862967"
+  },
+  "95cb57a3b727697a5c8d8c0c56ed2738": {
+    "company": "Databricks",
+    "title": "Startup Hunter Account Executive",
+    "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8966755002",
+    "location": "Paris, France",
+    "filter_reason": "no seniority indicator \u2014 included by default",
+    "first_seen": "2026-12-02T06:18:30.867918"
+  },
+  "f8fb5e368e50e753b5ba503b7022ef9e": {
+    "company": "Fivetran",
+    "title": "Competitive Intelligence Specialist",
+    "url": "https://www.fivetran.com/careers/job?gh_jid=8220869003",
+    "location": "Remote, California, United States, AMER",
+    "filter_reason": "no seniority indicator \u2014 included by default",
+    "first_seen": "2026-12-02T06:18:33.635868"
+  },
+  "f72778a313bb76a2a5bc8e63403f409f": {
+    "company": "Dialpad",
+    "title": "Account Executive, Mid-Market",
+    "url": "https://job-boards.greenhouse.io/dialpad/jobs/8965827002",
+    "location": "Sydney, Australia",
+    "filter_reason": "no seniority indicator \u2014 included by default",
+    "first_seen": "2026-12-02T06:18:35.435140"
+  },
+  "387007f1b3e2fd087e6ec112e783de95": {
+    "company": "GitLab",
+    "title": "Backend Engineer (Go), Primitives: Workflow Engine",
+    "url": "https://job-boards.greenhouse.io/gitlab/jobs/8962191002",
+    "location": "Remote, United Kingdom",
+    "filter_reason": "no seniority indicator \u2014 included by default",
+    "first_seen": "2026-12-02T06:18:36.973633"
+  },
+  "6173d33ba17f662c6a0ff88ef8128f0f": {
+    "company": "GitLab",
+    "title": "Enterprise Applications Developer, Enterprise AI",
+    "url": "https://job-boards.greenhouse.io/gitlab/jobs/8940982002",
+    "location": "Bangalore, India",
+    "filter_reason": "no seniority indicator \u2014 included by default",
+    "first_seen": "2026-12-02T06:18:36.973972"
+  },
+  "22a5a652019571069c0b31206f06e999": {
+    "company": "GitLab",
+    "title": "SMB Account Executive, Growth   ",
+    "url": "https://job-boards.greenhouse.io/gitlab/jobs/8962940002",
+    "location": "Remote, Canada; Remote, United Kingdom",
+    "filter_reason": "no seniority indicator \u2014 included by default",
+    "first_seen": "2026-12-02T06:18:36.974638"
+  },
+  "40966f1b369c3cd7fc6fe8bbea6e8a4c": {
+    "company": "Coinbase",
+    "title": "Complaints Analyst III",
+    "url": "https://www.coinbase.com/careers/positions/8434534?gh_jid=8434534",
+    "location": "Remote - Ireland",
+    "filter_reason": "no seniority indicator \u2014 included by default",
+    "first_seen": "2026-12-02T06:18:43.350522"
+  },
+  "80b10d71d32f882b77ed37969086b6fa": {
+    "company": "Coinbase",
+    "title": "Complaints Analyst III",
+    "url": "https://www.coinbase.com/careers/positions/8434570?gh_jid=8434570",
+    "location": "Manila, Philippines",
+    "filter_reason": "no seniority indicator \u2014 included by default",
+    "first_seen": "2026-12-02T06:18:43.350562"
+  },
+  "f80b85f26cfbec48cd26d91ab02719a6": {
+    "company": "Coinbase",
+    "title": "Complaints Analyst III",
+    "url": "https://www.coinbase.com/careers/positions/8434558?gh_jid=8434558",
+    "location": "Manila, Philippines",
+    "filter_reason": "no seniority indicator \u2014 included by default",
+    "first_seen": "2026-12-02T06:18:43.350571"
+  },
+  "3c6186e7422e621a997c47cfc00db85d": {
+    "company": "Coinbase",
+    "title": "Complaints Analyst III",
+    "url": "https://www.coinbase.com/careers/positions/8434561?gh_jid=8434561",
+    "location": "Manila, Philippines",
+    "filter_reason": "no seniority indicator \u2014 included by default",
+    "first_seen": "2026-12-02T06:18:43.350580"
+  },
+  "d10ac7a725e6eab2eee54f4052517dfc": {
+    "company": "Coinbase",
+    "title": "Complaints Analyst III",
+    "url": "https://www.coinbase.com/careers/positions/8434564?gh_jid=8434564",
+    "location": "Manila, Philippines",
+    "filter_reason": "no seniority indicator \u2014 included by default",
+    "first_seen": "2026-12-02T06:18:43.350599"
+  },
+  "8752ab8fbaf7d276dd546f2bd520e487": {
+    "company": "Coinbase",
+    "title": "Complaints Analyst III",
+    "url": "https://www.coinbase.com/careers/positions/8434567?gh_jid=8434567",
+    "location": "Manila, Philippines",
+    "filter_reason": "no seniority indicator \u2014 included by default",
+    "first_seen": "2026-12-02T06:18:43.350608"
+  },
+  "c53ca39ce8dd4103bfa7d1faa1e58978": {
+    "company": "Coinbase",
+    "title": "Complaints Analyst III",
+    "url": "https://www.coinbase.com/careers/positions/8434551?gh_jid=8434551",
+    "location": "Manila, Philippines",
+    "filter_reason": "no seniority indicator \u2014 included by default",
+    "first_seen": "2026-12-02T06:18:43.350617"
+  },
+  "9d28ada218a067d7994c5d95aa60bcba": {
+    "company": "Coinbase",
+    "title": "Complaints Analyst III",
+    "url": "https://www.coinbase.com/careers/positions/8434599?gh_jid=8434599",
+    "location": "Remote - Ireland",
+    "filter_reason": "no seniority indicator \u2014 included by default",
+    "first_seen": "2026-12-02T06:18:43.350626"
+  },
+  "dd134d07b9eeb2543f43d1eda2c134a4": {
+    "company": "Coinbase",
+    "title": "Marketing Insights Analyst, Growth Marketing",
+    "url": "https://www.coinbase.com/careers/positions/8434913?gh_jid=8434913",
+    "location": "Remote - USA",
+    "filter_reason": "no seniority indicator \u2014 included by default",
+    "first_seen": "2026-12-02T06:18:43.351060"
+  },
+  "dc78f5a5b51e4eda927aa57d590241a4": {
+    "company": "Affirm",
+    "title": "Software Engineer I, Fullstack (Disputes Platform)",
+    "url": "https://job-boards.greenhouse.io/affirm/jobs/8221921003",
+    "location": "Remote US",
+    "filter_reason": "no seniority indicator \u2014 included by default",
+    "first_seen": "2026-12-02T06:18:46.080385"
+  },
+  "83a981cee74910fd3bd08614f755e947": {
+    "company": "Affirm",
+    "title": "Software Engineer II, Fullstack (Zero to One Labs)",
+    "url": "https://job-boards.greenhouse.io/affirm/jobs/8207835003",
+    "location": "Remote Canada",
+    "filter_reason": "no seniority indicator \u2014 included by default",
+    "first_seen": "2026-12-02T06:18:46.080640"
+  },
+  "b68f4fc7e3b6f4325f555f88591d771a": {
+    "company": "Affirm",
+    "title": "Software Engineer II, Fullstack (Zero to One Labs)",
+    "url": "https://job-boards.greenhouse.io/affirm/jobs/8207833003",
+    "location": "Remote US",
+    "filter_reason": "no seniority indicator \u2014 included by default",
+    "first_seen": "2026-12-02T06:18:46.080651"
+  },
+  "4699f6b9ca536f64d074faf1870e44dd": {
+    "company": "Stripe",
+    "title": "Consumer Operations Associate ",
+    "url": "https://stripe.com/jobs/search?gh_jid=8420283",
+    "location": "Bengaluru",
+    "filter_reason": "title match: 'associate'",
+    "first_seen": "2026-12-02T06:18:47.139990"
+  },
+  "d521290051978246dde65e51936d5391": {
+    "company": "Stripe",
+    "title": "Renewals Specialist",
+    "url": "https://stripe.com/jobs/search?gh_jid=8432344",
+    "location": "Singapore",
+    "filter_reason": "no seniority indicator \u2014 included by default",
+    "first_seen": "2026-12-02T06:18:47.142713"
+  },
+  "2d66f792116c93f025ed74a0dc14473f": {
+    "company": "Gusto",
+    "title": "Future Opportunities: Health Insurance Sales",
+    "url": "https://job-boards.greenhouse.io/gusto/jobs/8435379",
+    "location": "Atlanta, GA - Hybrid; Denver, CO - Hybrid",
+    "filter_reason": "no seniority indicator \u2014 included by default",
+    "first_seen": "2026-12-02T06:18:47.865939"
+  },
+  "b7dfeb51153087437b413be44a2349f1": {
+    "company": "Carta",
+    "title": "Inbound KYC Analyst",
+    "url": "https://job-boards.greenhouse.io/carta/jobs/8046778003",
+    "location": "London",
+    "filter_reason": "no seniority indicator \u2014 included by default",
+    "first_seen": "2026-12-02T06:18:49.122301"
   }
 }
