@@ -57517,5 +57517,213 @@
     "location": "London",
     "filter_reason": "no seniority indicator \u2014 included by default",
     "first_seen": "2026-12-02T06:18:49.122301"
+  },
+  "4ae392e04f2e7fa43de3b24690ea5a86": {
+    "company": "Render",
+    "title": "Technical RecruiterRemote: United States",
+    "url": "https://jobs.ashbyhq.com/render/59234af4-4139-443d-9924-f39a7e39210d",
+    "location": "See posting",
+    "filter_reason": "no seniority indicator \u2014 included by default",
+    "first_seen": "2026-12-03T08:27:09.726330"
+  },
+  "aa3791ba2bff3b8c7f9ca62a7b3332b2": {
+    "company": "Cape",
+    "title": "Operations Analyst, Enterprise",
+    "url": "https://jobs.ashbyhq.com/Cape/c6c7f8aa-554f-4262-b683-a8fad3d03ac9",
+    "location": "Hybrid: New York, NY",
+    "filter_reason": "no seniority indicator \u2014 included by default",
+    "first_seen": "2026-12-03T08:27:12.568929"
+  },
+  "b42ba3afe75e46cda8c1cc9e4b650c6b": {
+    "company": "Northwood Space",
+    "title": "Product Security Engineer ",
+    "url": "https://jobs.ashbyhq.com/northwoodspace/37ca661e-e3ba-40af-875f-934c12bc82d6",
+    "location": "Torrance, CA",
+    "filter_reason": "no seniority indicator \u2014 included by default",
+    "first_seen": "2026-12-03T08:27:16.916090"
+  },
+  "5a2d96a5b3211fb6779c296f00cce3a2": {
+    "company": "Northwood Space",
+    "title": "DevSecOps Engineer",
+    "url": "https://jobs.ashbyhq.com/northwoodspace/bf5f2418-3f14-4b89-8e2b-e286371f10f2",
+    "location": "Torrance, CA",
+    "filter_reason": "no seniority indicator \u2014 included by default",
+    "first_seen": "2026-12-03T08:27:16.916104"
+  },
+  "d89dfdf4e4707c53bebbb48d5b91f790": {
+    "company": "Databricks",
+    "title": "Deployment Strategist - AMER Enterprise",
+    "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8968061002",
+    "location": "United States",
+    "filter_reason": "no seniority indicator \u2014 included by default",
+    "first_seen": "2026-12-03T08:27:33.665763"
+  },
+  "cf13c2728cd50245e32411d4554a5939": {
+    "company": "Databricks",
+    "title": "Enterprise Account Executive, Benelux",
+    "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8630913002",
+    "location": "Amsterdam, Netherlands",
+    "filter_reason": "no seniority indicator \u2014 included by default",
+    "first_seen": "2026-12-03T08:27:33.666163"
+  },
+  "224fcc0e8e3e590fa2ce134b651554c4": {
+    "company": "Databricks",
+    "title": "Enterprise Account Executive - CPG Vertical ",
+    "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=7698278002",
+    "location": "Remote - Colorado",
+    "filter_reason": "no seniority indicator \u2014 included by default",
+    "first_seen": "2026-12-03T08:27:33.666208"
+  },
+  "185d39354fb8bfbe99cc7e611b054329": {
+    "company": "Databricks",
+    "title": "Named Enterprise Account Executive",
+    "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8968292002",
+    "location": "Sydney, Australia",
+    "filter_reason": "no seniority indicator \u2014 included by default",
+    "first_seen": "2026-12-03T08:27:33.667410"
+  },
+  "82a0a9a8a874ae6df85baff162794443": {
+    "company": "GitLab",
+    "title": "Strategic Account Executive, Mexico",
+    "url": "https://job-boards.greenhouse.io/gitlab/jobs/8950780002",
+    "location": "Remote, Mexico",
+    "filter_reason": "no seniority indicator \u2014 included by default",
+    "first_seen": "2026-12-03T08:27:39.410579"
+  },
+  "239964309bccf139805ce13b2e0451c2": {
+    "company": "Coinbase",
+    "title": "Analyst II, Treasury Operations",
+    "url": "https://www.coinbase.com/careers/positions/8360494?gh_jid=8360494",
+    "location": "Remote - USA",
+    "filter_reason": "no seniority indicator \u2014 included by default",
+    "first_seen": "2026-12-03T08:27:45.732115"
+  },
+  "2a543617b3e81db223f338718d3ad742": {
+    "company": "Affirm",
+    "title": "Capital Markets Specialist I, Early Career",
+    "url": "https://job-boards.greenhouse.io/affirm/jobs/8205833003",
+    "location": "New York, New York, United States",
+    "filter_reason": "title match: 'early career'",
+    "first_seen": "2026-12-03T08:27:48.317189"
+  },
+  "416ad9ef16808467e1591ab876525d8a": {
+    "company": "Affirm",
+    "title": "Compensation Analyst I, Early Career",
+    "url": "https://job-boards.greenhouse.io/affirm/jobs/8200669003",
+    "location": "New York, New York, United States",
+    "filter_reason": "title match: 'early career'",
+    "first_seen": "2026-12-03T08:27:48.317233"
+  },
+  "591b2a5c5d1afd793d0b70276894494a": {
+    "company": "Affirm",
+    "title": "Compliance Analyst II, Fair Lending",
+    "url": "https://job-boards.greenhouse.io/affirm/jobs/8207850003",
+    "location": "Remote US",
+    "filter_reason": "no seniority indicator \u2014 included by default",
+    "first_seen": "2026-12-03T08:27:48.317272"
+  },
+  "2a4c5d5ebc0949f73d4454862713dff6": {
+    "company": "Affirm",
+    "title": "Internal Auditor I, Early Career",
+    "url": "https://job-boards.greenhouse.io/affirm/jobs/8206173003",
+    "location": "New York, New York, United States",
+    "filter_reason": "title match: 'intern'",
+    "first_seen": "2026-12-03T08:27:48.317429"
+  },
+  "ca7f5a79616ec3a6b4f6a6e63b723f16": {
+    "company": "Affirm",
+    "title": "Internal Controls Specialist II ",
+    "url": "https://job-boards.greenhouse.io/affirm/jobs/8220089003",
+    "location": "Remote Poland",
+    "filter_reason": "title match: 'intern'",
+    "first_seen": "2026-12-03T08:27:48.317438"
+  },
+  "1e247ff52c226879a83a0ecfaffd18e2": {
+    "company": "Affirm",
+    "title": "IT Engineer Intern (Summer 2027), Early Career",
+    "url": "https://job-boards.greenhouse.io/affirm/jobs/8011375003",
+    "location": "San Francisco, California, United States",
+    "filter_reason": "title match: 'intern'",
+    "first_seen": "2026-12-03T08:27:48.317445"
+  },
+  "142d245ea01386b14026181f177d280d": {
+    "company": "Affirm",
+    "title": "Licensing Specialist I",
+    "url": "https://job-boards.greenhouse.io/affirm/jobs/8215380003",
+    "location": "Remote US",
+    "filter_reason": "no seniority indicator \u2014 included by default",
+    "first_seen": "2026-12-03T08:27:48.317532"
+  },
+  "cad93228abccb3a7e41f20312f681c86": {
+    "company": "Affirm",
+    "title": "Software Engineer Intern - Machine Learning (Summer 2027), Early Career",
+    "url": "https://job-boards.greenhouse.io/affirm/jobs/8008645003",
+    "location": "San Francisco, California, United States",
+    "filter_reason": "title match: 'intern'",
+    "first_seen": "2026-12-03T08:27:48.318902"
+  },
+  "93b369c0134ce080d9bf765e60d94e86": {
+    "company": "Affirm",
+    "title": "Software Engineer Intern (Summer 2027), Early Career",
+    "url": "https://job-boards.greenhouse.io/affirm/jobs/8011590003",
+    "location": "San Francisco, California, United States",
+    "filter_reason": "title match: 'intern'",
+    "first_seen": "2026-12-03T08:27:48.318912"
+  },
+  "4a42da114ff36be555adf543ff8ea2a4": {
+    "company": "Stripe",
+    "title": "Account Executive, SMB Hunter",
+    "url": "https://stripe.com/jobs/search?gh_jid=8330808",
+    "location": "Sydney Or Mebourne",
+    "filter_reason": "no seniority indicator \u2014 included by default",
+    "first_seen": "2026-12-03T08:27:49.518544"
+  },
+  "00fb08450828b60c03a6c36d85aa4007": {
+    "company": "Stripe",
+    "title": "Account Executive, Startups - Existing Business",
+    "url": "https://stripe.com/jobs/search?gh_jid=8319491",
+    "location": "Dublin",
+    "filter_reason": "no seniority indicator \u2014 included by default",
+    "first_seen": "2026-12-03T08:27:49.518665"
+  },
+  "1520a57edf7e563f29588fa543f5c267": {
+    "company": "Stripe",
+    "title": "Channel Sales Executive, AWS",
+    "url": "https://stripe.com/jobs/search?gh_jid=8387826",
+    "location": "San Francisco, Seattle, New York City, Chicago",
+    "filter_reason": "no seniority indicator \u2014 included by default",
+    "first_seen": "2026-12-03T08:27:49.519222"
+  },
+  "3d38c01ef6afdfdb630f5b7b2e544ba6": {
+    "company": "Stripe",
+    "title": "Marketing Strategy & Operations Business Partner, OCMO",
+    "url": "https://stripe.com/jobs/search?gh_jid=8329719",
+    "location": "San Francisco, New York, Seattle, Chicago, Atlanta, Remote in the US ",
+    "filter_reason": "no seniority indicator \u2014 included by default",
+    "first_seen": "2026-12-03T08:27:49.521273"
+  },
+  "96863e5ccac56b6cfdb87626e539cc32": {
+    "company": "Stripe",
+    "title": "Network Engineer",
+    "url": "https://stripe.com/jobs/search?gh_jid=8407673",
+    "location": "San Francisco",
+    "filter_reason": "no seniority indicator \u2014 included by default",
+    "first_seen": "2026-12-03T08:27:49.521360"
+  },
+  "d168d1afb2afa1fda5ae78003b9b5ff0": {
+    "company": "Stripe",
+    "title": "People Consultant",
+    "url": "https://stripe.com/jobs/search?gh_jid=8439340",
+    "location": "Dublin, Ireland",
+    "filter_reason": "no seniority indicator \u2014 included by default",
+    "first_seen": "2026-12-03T08:27:49.521677"
+  },
+  "942d204cc9b75763d9a5381778e82e15": {
+    "company": "Carta",
+    "title": "Commercial Contracts Lawyer",
+    "url": "https://job-boards.greenhouse.io/carta/jobs/8221700003",
+    "location": "Denver, Hamilton, Sandy, Dallas",
+    "filter_reason": "no seniority indicator \u2014 included by default",
+    "first_seen": "2026-12-03T08:27:51.399295"
   }
 }
