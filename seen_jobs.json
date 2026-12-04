@@ -57925,5 +57925,109 @@
     "location": "Remote US",
     "filter_reason": "title match: 'associate'",
     "first_seen": "2026-12-04T15:31:11.374940"
+  },
+  "666d6b82773a9b68ae44afdc479d4401": {
+    "company": "Spade",
+    "title": "Data QA Specialist (Full-Time, Hourly)",
+    "url": "https://jobs.ashbyhq.com/spade/e8b20c19-e6c5-458f-a6a7-1d40878768cf",
+    "location": "Remote (US Only)",
+    "filter_reason": "no seniority indicator \u2014 included by default",
+    "first_seen": "2026-12-04T22:53:17.449227"
+  },
+  "614d19e169b75ffdf35fac7d303d92fd": {
+    "company": "Isembard",
+    "title": "Quality Engineer",
+    "url": "https://jobs.ashbyhq.com/isembard/d1a4c12f-d736-4bdc-bb98-257ad5f3f1bd",
+    "location": "Dallas, TX",
+    "filter_reason": "no seniority indicator \u2014 included by default",
+    "first_seen": "2026-12-04T22:53:30.041658"
+  },
+  "0b634974747111b99a0d7c35fda3746b": {
+    "company": "Databricks",
+    "title": "Deployment Strategist - AMER Industries",
+    "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8968108002",
+    "location": "United States",
+    "filter_reason": "no seniority indicator \u2014 included by default",
+    "first_seen": "2026-12-04T22:53:32.857860"
+  },
+  "d83f66b8e5b54711abf6c70a8c696aab": {
+    "company": "Databricks",
+    "title": "Executive Assistant",
+    "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8971489002",
+    "location": "Costa Rica",
+    "filter_reason": "no seniority indicator \u2014 included by default",
+    "first_seen": "2026-12-04T22:53:32.858506"
+  },
+  "8445c4665a35ee68b625105e690cb2ad": {
+    "company": "Databricks",
+    "title": "Forward Deployed Engineer (FDE) - Communications, Media, Entertainment & Games",
+    "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8461163002",
+    "location": "Atlanta, Georgia; Austin, Texas; Boston, Massachusetts; Chicago, Illinois; Dallas, Texas; Denver, Colorado; Indiana; Los Angeles, California; New York City, New York; San Francisco, California; Seattle, Washington; Washington, D.C.",
+    "filter_reason": "no seniority indicator \u2014 included by default",
+    "first_seen": "2026-12-04T22:53:32.858618"
+  },
+  "faf1202a59351713afa273efefbcd0b3": {
+    "company": "Databricks",
+    "title": "Named Hunter Account Executive",
+    "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8948858002",
+    "location": "California; Denver, Colorado; San Francisco, California; Seattle, Washington; West Coast - United States",
+    "filter_reason": "no seniority indicator \u2014 included by default",
+    "first_seen": "2026-12-04T22:53:32.859502"
+  },
+  "eb0664f09b6d87c2b69b32c7d984a6ba": {
+    "company": "Tanium",
+    "title": "Product Management Intern \u2013\u00a0Summer 2027",
+    "url": "https://job-boards.greenhouse.io/tanium/jobs/8181019",
+    "location": "Addison, TX (Hybrid); Bellevue, WA (Hybrid); Durham, NC (Hybrid); Walnut Creek, CA (Hybrid)",
+    "filter_reason": "title match: 'intern'",
+    "first_seen": "2026-12-04T22:53:40.511673"
+  },
+  "b2b943a72e0ed5a7741e935e929381a0": {
+    "company": "Coinbase",
+    "title": "Counsel, Institutional",
+    "url": "https://www.coinbase.com/careers/positions/8432022?gh_jid=8432022",
+    "location": "Remote - USA",
+    "filter_reason": "no seniority indicator \u2014 included by default",
+    "first_seen": "2026-12-04T22:53:45.694301"
+  },
+  "a0e771f2b2848ee9e3d00af781937cc7": {
+    "company": "Coinbase",
+    "title": "Software Engineer",
+    "url": "https://www.coinbase.com/careers/positions/8443733?gh_jid=8443733",
+    "location": "Remote - USA",
+    "filter_reason": "no seniority indicator \u2014 included by default",
+    "first_seen": "2026-12-04T22:53:45.695423"
+  },
+  "5fe6ff2a87cba097d474eedecbe29330": {
+    "company": "Affirm",
+    "title": "Software Engineer I, Backend",
+    "url": "https://job-boards.greenhouse.io/affirm/jobs/8222697003",
+    "location": "Remote US",
+    "filter_reason": "no seniority indicator \u2014 included by default",
+    "first_seen": "2026-12-04T22:53:48.442267"
+  },
+  "79c483775d9396ea3a9b9d6626f831d1": {
+    "company": "Affirm",
+    "title": "Software Engineer I, Backend ",
+    "url": "https://job-boards.greenhouse.io/affirm/jobs/8222698003",
+    "location": "Remote Canada",
+    "filter_reason": "no seniority indicator \u2014 included by default",
+    "first_seen": "2026-12-04T22:53:48.442288"
+  },
+  "a5ce4c78c59e8a7c151365174a5fec4c": {
+    "company": "Stripe",
+    "title": "Frontend Engineer, Payments & Risk",
+    "url": "https://stripe.com/jobs/search?gh_jid=8289422",
+    "location": "N/A",
+    "filter_reason": "no seniority indicator \u2014 included by default",
+    "first_seen": "2026-12-04T22:53:49.614839"
+  },
+  "6ef5fd881b43093b975d31cfe1245cee": {
+    "company": "Stripe",
+    "title": "People Process Optimization Specialist",
+    "url": "https://stripe.com/jobs/search?gh_jid=8386608",
+    "location": "US-Remote; US-Chicago; US-Illinois; CA-Remote; CA-Toronto",
+    "filter_reason": "no seniority indicator \u2014 included by default",
+    "first_seen": "2026-12-04T22:53:49.616261"
   }
 }
