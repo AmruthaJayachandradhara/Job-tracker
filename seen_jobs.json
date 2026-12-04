@@ -57893,5 +57893,37 @@
     "location": "Scottsdale, AZ - Hybrid",
     "filter_reason": "no seniority indicator \u2014 included by default",
     "first_seen": "2026-12-04T06:55:09.240271"
+  },
+  "39442eef2a9fc8a5ed51a3fdbea1749e": {
+    "company": "GitLab",
+    "title": "BackendEngineer, Source Code: Repository Services (Ruby)",
+    "url": "https://job-boards.greenhouse.io/gitlab/jobs/8912709002",
+    "location": "Remote, United Kingdom",
+    "filter_reason": "no seniority indicator \u2014 included by default",
+    "first_seen": "2026-12-04T15:31:02.538559"
+  },
+  "608af82c957ec281ee738e61ed1b3d5e": {
+    "company": "GitLab",
+    "title": "Strategic Account Executive, Financial Services - US West ",
+    "url": "https://job-boards.greenhouse.io/gitlab/jobs/8965167002",
+    "location": "Remote, United States",
+    "filter_reason": "no seniority indicator \u2014 included by default",
+    "first_seen": "2026-12-04T15:31:02.539269"
+  },
+  "0fef6c6208d54967cad9da1aec60d230": {
+    "company": "Affirm",
+    "title": "Customer Advocacy Associate II",
+    "url": "https://job-boards.greenhouse.io/affirm/jobs/8221726003",
+    "location": "Remote US",
+    "filter_reason": "title match: 'associate'",
+    "first_seen": "2026-12-04T15:31:11.374924"
+  },
+  "d91e62d9658ec384651342e9dc668ef9": {
+    "company": "Affirm",
+    "title": "Customer Advocacy Associate II",
+    "url": "https://job-boards.greenhouse.io/affirm/jobs/8221722003",
+    "location": "Remote US",
+    "filter_reason": "title match: 'associate'",
+    "first_seen": "2026-12-04T15:31:11.374940"
   }
 }
