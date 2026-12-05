@@ -58029,5 +58029,13 @@
     "location": "US-Remote; US-Chicago; US-Illinois; CA-Remote; CA-Toronto",
     "filter_reason": "no seniority indicator \u2014 included by default",
     "first_seen": "2026-12-04T22:53:49.616261"
+  },
+  "772045f0b95aec398fe3fef69fb43bbb": {
+    "company": "Spade",
+    "title": "GTM Recruiter",
+    "url": "https://jobs.ashbyhq.com/spade/7367be47-e063-4d05-90ce-a69068ba8ecc",
+    "location": "New York, NY",
+    "filter_reason": "no seniority indicator \u2014 included by default",
+    "first_seen": "2026-12-05T21:01:54.602943"
   }
 }
