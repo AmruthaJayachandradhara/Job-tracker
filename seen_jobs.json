@@ -58037,5 +58037,21 @@
     "location": "New York, NY",
     "filter_reason": "no seniority indicator \u2014 included by default",
     "first_seen": "2026-12-05T21:01:54.602943"
+  },
+  "c65b55488eb095f0a6b7e647caab63db": {
+    "company": "Tanium",
+    "title": "Commercial Account Executive",
+    "url": "https://job-boards.greenhouse.io/tanium/jobs/8439702",
+    "location": "Osaka, Japan (Hybrid)",
+    "filter_reason": "no seniority indicator \u2014 included by default",
+    "first_seen": "2026-12-07T01:36:07.731536"
+  },
+  "b3bea0e04160414069d3d70bd38be97c": {
+    "company": "Stripe",
+    "title": "Account Executive, China (Account Management)",
+    "url": "https://stripe.com/jobs/search?gh_jid=8441541",
+    "location": "Singapore",
+    "filter_reason": "no seniority indicator \u2014 included by default",
+    "first_seen": "2026-12-07T01:36:16.732986"
   }
 }
