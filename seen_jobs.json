@@ -58077,5 +58077,141 @@
     "location": "Bengaluru",
     "filter_reason": "no seniority indicator \u2014 included by default",
     "first_seen": "2026-12-07T10:44:37.368319"
+  },
+  "ab2c84e7d8b700d5a3d6b28dd02038d1": {
+    "company": "Profound",
+    "title": "Solutions Consultant (French-speaking)",
+    "url": "https://jobs.ashbyhq.com/Profound/d8141f82-4cad-45e2-88c9-11ab7ee238f4",
+    "location": "London, England",
+    "filter_reason": "no seniority indicator \u2014 included by default",
+    "first_seen": "2026-12-08T00:10:20.066950"
+  },
+  "5c432a89415e1066a1f4493710a24d26": {
+    "company": "Profound",
+    "title": "Solutions Consultant (Italian-speaking)",
+    "url": "https://jobs.ashbyhq.com/Profound/c5cb8475-1712-41fd-84a1-bf1c7c8b24ae",
+    "location": "London, England",
+    "filter_reason": "no seniority indicator \u2014 included by default",
+    "first_seen": "2026-12-08T00:10:20.066975"
+  },
+  "58f6db7169176857da12ff3aa20786ee": {
+    "company": "Profound",
+    "title": "Solutions Consultant (German-speaking)",
+    "url": "https://jobs.ashbyhq.com/Profound/58a5d288-855e-4693-927f-9d5d3601d816",
+    "location": "Germany",
+    "filter_reason": "no seniority indicator \u2014 included by default",
+    "first_seen": "2026-12-08T00:10:20.066983"
+  },
+  "135df4afeaeef11e202a6cc8e290a442": {
+    "company": "Profound",
+    "title": "Solutions Consultant (Spanish-speaking)",
+    "url": "https://jobs.ashbyhq.com/Profound/dd6638e1-5111-412a-b1be-fbcd9404e3a3",
+    "location": "London, England",
+    "filter_reason": "no seniority indicator \u2014 included by default",
+    "first_seen": "2026-12-08T00:10:20.067058"
+  },
+  "009d52918894023d9e0344ec35e4d872": {
+    "company": "Databricks",
+    "title": "Strategic Enterprise Account Executive",
+    "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8956726002",
+    "location": "Remote - Ohio",
+    "filter_reason": "no seniority indicator \u2014 included by default",
+    "first_seen": "2026-12-08T00:10:31.835996"
+  },
+  "80b460c89cca741545a8f7b35075155a": {
+    "company": "GitLab",
+    "title": "Fullsatck Engineer (Typescript), AI Engineering: Duo Client SDK",
+    "url": "https://job-boards.greenhouse.io/gitlab/jobs/8698330002",
+    "location": "Remote, Canada",
+    "filter_reason": "no seniority indicator \u2014 included by default",
+    "first_seen": "2026-12-08T00:10:37.670030"
+  },
+  "68901d480d2816f95f9ae556881690ca": {
+    "company": "Tanium",
+    "title": "Enterprise Services Engineer - Suffolk, VA",
+    "url": "https://job-boards.greenhouse.io/tanium/jobs/8447732",
+    "location": "Suffolk, VA",
+    "filter_reason": "no seniority indicator \u2014 included by default",
+    "first_seen": "2026-12-08T00:10:38.990472"
+  },
+  "04ea5fd78d00d96899875c12bf0ee622": {
+    "company": "Coinbase",
+    "title": "Complaints Analyst III",
+    "url": "https://www.coinbase.com/careers/positions/8445083?gh_jid=8445083",
+    "location": "Remote - Singapore",
+    "filter_reason": "no seniority indicator \u2014 included by default",
+    "first_seen": "2026-12-08T00:10:43.915548"
+  },
+  "1de797b32826ec2efd8767cbf8c4ca02": {
+    "company": "EarnIn",
+    "title": "Gen AI Contractor",
+    "url": "https://job-boards.greenhouse.io/earnin/jobs/8457667",
+    "location": "Bengaluru, India",
+    "filter_reason": "no seniority indicator \u2014 included by default",
+    "first_seen": "2026-12-08T00:10:45.732947"
+  },
+  "6e4360ca0d8bb3544c1d36809f23b74c": {
+    "company": "Affirm",
+    "title": "Administrative Assistant IV",
+    "url": "https://job-boards.greenhouse.io/affirm/jobs/8224082003",
+    "location": "Remote Canada",
+    "filter_reason": "no seniority indicator \u2014 included by default",
+    "first_seen": "2026-12-08T00:10:46.503363"
+  },
+  "eba99afd8ee6a9bfdc007d7d35abe4f0": {
+    "company": "Affirm",
+    "title": "Administrative Assistant IV",
+    "url": "https://job-boards.greenhouse.io/affirm/jobs/8224080003",
+    "location": "Remote US",
+    "filter_reason": "no seniority indicator \u2014 included by default",
+    "first_seen": "2026-12-08T00:10:46.503384"
+  },
+  "688e2744a6b89e50b6568a5bea25d952": {
+    "company": "Affirm",
+    "title": "Software Engineer I, Backend (Edge Traffic)   ",
+    "url": "https://job-boards.greenhouse.io/affirm/jobs/8208526003",
+    "location": "Remote Canada",
+    "filter_reason": "no seniority indicator \u2014 included by default",
+    "first_seen": "2026-12-08T00:10:46.504365"
+  },
+  "025769a91f040cba6df75187a96fb24c": {
+    "company": "Stripe",
+    "title": "Account Executive, Enterprise (Grower) ",
+    "url": "https://stripe.com/jobs/search?gh_jid=8431967",
+    "location": "US-San Francisco",
+    "filter_reason": "no seniority indicator \u2014 included by default",
+    "first_seen": "2026-12-08T00:10:47.489379"
+  },
+  "2b18dcd5ced2c99fc2a3d5d508fb0d46": {
+    "company": "Stripe",
+    "title": "Account Executive, Startups (Grower - France)",
+    "url": "https://stripe.com/jobs/search?gh_jid=8456595",
+    "location": "Dublin",
+    "filter_reason": "no seniority indicator \u2014 included by default",
+    "first_seen": "2026-12-08T00:10:47.490004"
+  },
+  "1095bec2e3db52ae311e411015e22c9f": {
+    "company": "Stripe",
+    "title": "Recruiting Business Operations Analyst",
+    "url": "https://stripe.com/jobs/search?gh_jid=8404120",
+    "location": "US-Remote, Chicago, Atlanta",
+    "filter_reason": "no seniority indicator \u2014 included by default",
+    "first_seen": "2026-12-08T00:10:47.492331"
+  },
+  "ff58eaa89d5ad4d842e1a621163f14ff": {
+    "company": "Stripe",
+    "title": "Sales Development Representative (German Fluency) ",
+    "url": "https://stripe.com/jobs/search?gh_jid=6570259",
+    "location": "Dublin",
+    "filter_reason": "no seniority indicator \u2014 included by default",
+    "first_seen": "2026-12-08T00:10:47.492473"
+  },
+  "c7bb72ccde02bef800d7b8cefbe27b73": {
+    "company": "Stripe",
+    "title": "Security GRC Analyst, BBSA",
+    "url": "https://stripe.com/jobs/search?gh_jid=8443028",
+    "location": "Luxembourg",
+    "filter_reason": "no seniority indicator \u2014 included by default",
+    "first_seen": "2026-12-08T00:10:47.492696"
   }
 }
