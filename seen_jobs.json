@@ -58213,5 +58213,13 @@
     "location": "Luxembourg",
     "filter_reason": "no seniority indicator \u2014 included by default",
     "first_seen": "2026-12-08T00:10:47.492696"
+  },
+  "89ead74d18851eae881310c2a44b908e": {
+    "company": "Northwood Space",
+    "title": "Software Engineer (Prism)",
+    "url": "https://jobs.ashbyhq.com/northwoodspace/3322d72a-45a2-4e93-81f6-edc07132130c",
+    "location": "Torrance, CA",
+    "filter_reason": "no seniority indicator \u2014 included by default",
+    "first_seen": "2026-12-08T11:28:40.923327"
   }
 }
