@@ -58221,5 +58221,181 @@
     "location": "Torrance, CA",
     "filter_reason": "no seniority indicator \u2014 included by default",
     "first_seen": "2026-12-08T11:28:40.923327"
+  },
+  "3e95b9797d6b078fe565d821edde033f": {
+    "company": "Profound",
+    "title": "Solutions Consultant, Berlin (German-speaking)",
+    "url": "https://jobs.ashbyhq.com/Profound/58a5d288-855e-4693-927f-9d5d3601d816",
+    "location": "Germany",
+    "filter_reason": "no seniority indicator \u2014 included by default",
+    "first_seen": "2026-12-08T22:47:38.455991"
+  },
+  "9a056278d4fb550f3bf7d877e2daf45e": {
+    "company": "Databricks",
+    "title": "AI Engineer \u2013 Forward Deployed Engineering (AI FDE), U.S. Public Sector (Federal Focus)",
+    "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8931449002",
+    "location": "Maryland; Virginia; Washington, D.C.",
+    "filter_reason": "no seniority indicator \u2014 included by default",
+    "first_seen": "2026-12-08T22:47:50.365862"
+  },
+  "9e4d440b6c083682c12041f792e65578": {
+    "company": "Databricks",
+    "title": "AVP, Field Engineering",
+    "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8927855002",
+    "location": "United States",
+    "filter_reason": "no seniority indicator \u2014 included by default",
+    "first_seen": "2026-12-08T22:47:50.365989"
+  },
+  "874e7e3601b7504539e50a82b029e2d1": {
+    "company": "Databricks",
+    "title": "Strategic Account Executive, Financial Services",
+    "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8975994002",
+    "location": "Amsterdam, Netherlands",
+    "filter_reason": "no seniority indicator \u2014 included by default",
+    "first_seen": "2026-12-08T22:47:50.371857"
+  },
+  "d3d9b526522bdca8c2a4f8a48c2bba8a": {
+    "company": "Fivetran",
+    "title": "AI Technical Engineer",
+    "url": "https://www.fivetran.com/careers/job?gh_jid=8225825003",
+    "location": "Oakland, California, United States, AMER",
+    "filter_reason": "no seniority indicator \u2014 included by default",
+    "first_seen": "2026-12-08T22:47:53.007467"
+  },
+  "43eb5ff17e61b3e14ac2b60251770ace": {
+    "company": "Fivetran",
+    "title": "Sales Development Representative, Spanish Speaker",
+    "url": "https://www.fivetran.com/careers/job?gh_jid=8228837003",
+    "location": "IRL - Dublin (dbt)",
+    "filter_reason": "no seniority indicator \u2014 included by default",
+    "first_seen": "2026-12-08T22:47:53.008010"
+  },
+  "6764ed117ff06b34fd57578a3f6cd541": {
+    "company": "GitLab",
+    "title": "Customer Success Engineer, MEA",
+    "url": "https://job-boards.greenhouse.io/gitlab/jobs/8968436002",
+    "location": "Remote, KSA",
+    "filter_reason": "no seniority indicator \u2014 included by default",
+    "first_seen": "2026-12-08T22:47:56.185776"
+  },
+  "e1bd02ce09a4994e9157eb037c3eadbb": {
+    "company": "GitLab",
+    "title": "Intermediate Backend Engineer",
+    "url": "https://job-boards.greenhouse.io/gitlab/jobs/8952867002",
+    "location": "Remote, Canada; Remote, United States",
+    "filter_reason": "no seniority indicator \u2014 included by default",
+    "first_seen": "2026-12-08T22:47:56.185986"
+  },
+  "0817c5bb9636a2ad5d31b8adff7f2cb0": {
+    "company": "Tanium",
+    "title": "Threat Hunter",
+    "url": "https://job-boards.greenhouse.io/tanium/jobs/8447860",
+    "location": "Reston, VA (Hybrid)",
+    "filter_reason": "no seniority indicator \u2014 included by default",
+    "first_seen": "2026-12-08T22:47:57.532348"
+  },
+  "da63f99e67f867ec9ca07d0db91b80d4": {
+    "company": "Coinbase",
+    "title": "Data Analytics Engineer",
+    "url": "https://www.coinbase.com/careers/positions/8447396?gh_jid=8447396",
+    "location": "Remote - USA",
+    "filter_reason": "no seniority indicator \u2014 included by default",
+    "first_seen": "2026-12-08T22:48:02.530809"
+  },
+  "cfcada8c48fddb726ce536e05e1be678": {
+    "company": "Coinbase",
+    "title": "Software Engineer",
+    "url": "https://www.coinbase.com/careers/positions/8457950?gh_jid=8457950",
+    "location": "Remote - USA",
+    "filter_reason": "no seniority indicator \u2014 included by default",
+    "first_seen": "2026-12-08T22:48:02.531696"
+  },
+  "beb1938e5ab4ab18371f68a2a4ba6d52": {
+    "company": "Mercury",
+    "title": "Software Engineering Intern - Summer 2027",
+    "url": "https://job-boards.greenhouse.io/mercury/jobs/6284031004",
+    "location": "New York, NY or San Francisco, CA",
+    "filter_reason": "title match: 'intern'",
+    "first_seen": "2026-12-08T22:48:03.163227"
+  },
+  "da66103553fd2874d6f6b286999ad5fb": {
+    "company": "EarnIn",
+    "title": "Administrative Assistant ",
+    "url": "https://job-boards.greenhouse.io/earnin/jobs/8396519",
+    "location": "Mexico City, Mexico",
+    "filter_reason": "no seniority indicator \u2014 included by default",
+    "first_seen": "2026-12-08T22:48:04.346952"
+  },
+  "5840eb9d6df4025b1051cd0a34a21c87": {
+    "company": "Stripe",
+    "title": "Account Executive, Fraud & Risk",
+    "url": "https://stripe.com/jobs/search?gh_jid=8446427",
+    "location": "Dublin",
+    "filter_reason": "no seniority indicator \u2014 included by default",
+    "first_seen": "2026-12-08T22:48:06.159760"
+  },
+  "4e53ef40647e12ec87be19b180ef4606": {
+    "company": "Stripe",
+    "title": "Account Executive, Italy Enterprise Grower ",
+    "url": "https://stripe.com/jobs/search?gh_jid=8421102",
+    "location": "Milan, Italy ",
+    "filter_reason": "no seniority indicator \u2014 included by default",
+    "first_seen": "2026-12-08T22:48:06.159807"
+  },
+  "eccba1e1e1e7eb691caf547d1ba466b8": {
+    "company": "Stripe",
+    "title": "Android Engineer, Terminal, US",
+    "url": "https://stripe.com/jobs/search?gh_jid=8465328",
+    "location": "San Francisco, Seattle",
+    "filter_reason": "no seniority indicator \u2014 included by default",
+    "first_seen": "2026-12-08T22:48:06.160639"
+  },
+  "9108320a3bc3eded7969b93be6c99a59": {
+    "company": "Stripe",
+    "title": "Design Engineer, Design AI",
+    "url": "https://stripe.com/jobs/search?gh_jid=8464634",
+    "location": "US / Canada",
+    "filter_reason": "no seniority indicator \u2014 included by default",
+    "first_seen": "2026-12-08T22:48:06.161167"
+  },
+  "10a47758ff0e0027a66f3f133e6d8a4e": {
+    "company": "Stripe",
+    "title": "Market Researcher, Pricing Strategy",
+    "url": "https://stripe.com/jobs/search?gh_jid=8461052",
+    "location": "United States",
+    "filter_reason": "no seniority indicator \u2014 included by default",
+    "first_seen": "2026-12-08T22:48:06.162517"
+  },
+  "2e29cdbd7dfb5315071397cf58ed49b2": {
+    "company": "Stripe",
+    "title": "Product Designer, Design AI",
+    "url": "https://stripe.com/jobs/search?gh_jid=8464591",
+    "location": "US / Canada",
+    "filter_reason": "no seniority indicator \u2014 included by default",
+    "first_seen": "2026-12-08T22:48:06.162907"
+  },
+  "fcc918c8f6fb6f2b23c18efdb9423b66": {
+    "company": "Stripe",
+    "title": "Product Designer, Revenue",
+    "url": "https://stripe.com/jobs/search?gh_jid=8448104",
+    "location": "US / Canada",
+    "filter_reason": "no seniority indicator \u2014 included by default",
+    "first_seen": "2026-12-08T22:48:06.162947"
+  },
+  "ad37c738585c570355fe4764963732df": {
+    "company": "Stripe",
+    "title": "Software Engineer, Differentiated Onboarding",
+    "url": "https://stripe.com/jobs/search?gh_jid=8419657",
+    "location": "Dublin",
+    "filter_reason": "no seniority indicator \u2014 included by default",
+    "first_seen": "2026-12-08T22:48:06.163977"
+  },
+  "44d1819fc544a764414dd6b14829ef05": {
+    "company": "Stripe",
+    "title": "Software Engineer, Terminal Developer Productivity",
+    "url": "https://stripe.com/jobs/search?gh_jid=8318506",
+    "location": "US - San Francisco, Seattle, New York City",
+    "filter_reason": "no seniority indicator \u2014 included by default",
+    "first_seen": "2026-12-08T22:48:06.164168"
   }
 }
