@@ -58477,5 +58477,197 @@
     "location": "NYC, SF",
     "filter_reason": "no seniority indicator \u2014 included by default",
     "first_seen": "2026-12-09T07:20:29.181733"
+  },
+  "e83423a7198153ebe4462bc45fdf888b": {
+    "company": "Northwood Space",
+    "title": "Ka-band Product Owner (Prism)",
+    "url": "https://jobs.ashbyhq.com/northwoodspace/27a2560e-7581-4224-a364-7c93903365f3",
+    "location": "Torrance, CA",
+    "filter_reason": "no seniority indicator \u2014 included by default",
+    "first_seen": "2026-12-09T22:55:15.265004"
+  },
+  "be71e1ab8e13e3a2e068fb8bced64ab7": {
+    "company": "Profound",
+    "title": "Mid-Market Customer Account Executive",
+    "url": "https://jobs.ashbyhq.com/Profound/dfb53d1d-0894-41cf-aa10-8f434826700e",
+    "location": "New York, New York",
+    "filter_reason": "no seniority indicator \u2014 included by default",
+    "first_seen": "2026-12-09T22:55:21.798439"
+  },
+  "9cfd604e4bd62f343c803318eb970a68": {
+    "company": "Profound",
+    "title": "Customer Account Executive (Agency)",
+    "url": "https://jobs.ashbyhq.com/Profound/fd1d322e-a6b2-4075-88f2-23eb69e9e43e",
+    "location": "New York, New York",
+    "filter_reason": "no seniority indicator \u2014 included by default",
+    "first_seen": "2026-12-09T22:55:21.798606"
+  },
+  "9c84599a5a5db3da95c8e0108dfc3e79": {
+    "company": "Profound",
+    "title": "Enterprise Customer Account Executive",
+    "url": "https://jobs.ashbyhq.com/Profound/601b6daa-5359-46fd-a94f-afe793cdd4bf",
+    "location": "New York, New York",
+    "filter_reason": "no seniority indicator \u2014 included by default",
+    "first_seen": "2026-12-09T22:55:21.798862"
+  },
+  "9233f88acbb8caff53fdef96661959fe": {
+    "company": "Profound",
+    "title": "Growth Designer",
+    "url": "https://jobs.ashbyhq.com/Profound/0f6ecaa8-3075-4771-8289-e12a2e0d14de",
+    "location": "New York, New York",
+    "filter_reason": "no seniority indicator \u2014 included by default",
+    "first_seen": "2026-12-09T22:55:21.799067"
+  },
+  "a23b44f120bdcb269cb3892040b1705c": {
+    "company": "Profound",
+    "title": "Growth Marketing, Lifecycle",
+    "url": "https://jobs.ashbyhq.com/Profound/eeb8b299-f3d5-4b65-91c0-26428d2f55a2",
+    "location": "New York, New York",
+    "filter_reason": "no seniority indicator \u2014 included by default",
+    "first_seen": "2026-12-09T22:55:21.799096"
+  },
+  "f4cc38ba8dedf5f9c46aec2e8578d332": {
+    "company": "Profound",
+    "title": "Growth Marketing, ABM",
+    "url": "https://jobs.ashbyhq.com/Profound/148488e0-0776-44a8-9ae7-c987db1560b6",
+    "location": "New York, New York",
+    "filter_reason": "no seniority indicator \u2014 included by default",
+    "first_seen": "2026-12-09T22:55:21.799107"
+  },
+  "05309134b09c406083a0ec04225f4dc8": {
+    "company": "Encord",
+    "title": "Revenue Associate, Enablement",
+    "url": "https://jobs.ashbyhq.com/encord/f2601b44-42ee-4403-a9a6-b29b8937f4b6",
+    "location": "London",
+    "filter_reason": "title match: 'associate'",
+    "first_seen": "2026-12-09T22:55:22.347683"
+  },
+  "a2984274269bd3a00a1b2ac68b5219af": {
+    "company": "Encord",
+    "title": "Revenue Associate, RevOps",
+    "url": "https://jobs.ashbyhq.com/encord/abfd6427-3ec8-435f-9a2a-d01f48d03207",
+    "location": "London",
+    "filter_reason": "title match: 'associate'",
+    "first_seen": "2026-12-09T22:55:22.347960"
+  },
+  "eaef54ad31a871b7118f67278f7f5d65": {
+    "company": "Databricks",
+    "title": "Business Development Representative (Hebrew-speaking) ",
+    "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8974807002",
+    "location": "Paris, France",
+    "filter_reason": "no seniority indicator \u2014 included by default",
+    "first_seen": "2026-12-09T22:55:33.711922"
+  },
+  "dbfed4699187353a96b3dcc3ac8e9eb5": {
+    "company": "Databricks",
+    "title": "Business Development Representative (Italian-speaking) ",
+    "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8974809002",
+    "location": "Paris, France",
+    "filter_reason": "no seniority indicator \u2014 included by default",
+    "first_seen": "2026-12-09T22:55:33.711946"
+  },
+  "63d83699fd96fa7bd384e39917a593c7": {
+    "company": "Databricks",
+    "title": "Business Development Representative (Spanish-speaking) ",
+    "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8974811002",
+    "location": "Paris, France",
+    "filter_reason": "no seniority indicator \u2014 included by default",
+    "first_seen": "2026-12-09T22:55:33.711961"
+  },
+  "af9d9105b35bf91c9aaa0d1c354d574c": {
+    "company": "Databricks",
+    "title": "Strategic Enterprise Account Executive, TSA",
+    "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8958602002",
+    "location": "Remote - Washington D.C.",
+    "filter_reason": "no seniority indicator \u2014 included by default",
+    "first_seen": "2026-12-09T22:55:33.718953"
+  },
+  "7454f23094b719df46ec14cb21fcecdd": {
+    "company": "Fivetran",
+    "title": "Business Development Rep, Commercial",
+    "url": "https://www.fivetran.com/careers/job?gh_jid=8228431003",
+    "location": "Sydney, New South Wales, Australia, APAC",
+    "filter_reason": "no seniority indicator \u2014 included by default",
+    "first_seen": "2026-12-09T22:55:36.491884"
+  },
+  "083f8184ab72c4d29d1a02db94236836": {
+    "company": "GitLab",
+    "title": "Fullstack Engineer (Typescript), AI Engineering: Duo Client SDK",
+    "url": "https://job-boards.greenhouse.io/gitlab/jobs/8698330002",
+    "location": "Remote, Canada",
+    "filter_reason": "no seniority indicator \u2014 included by default",
+    "first_seen": "2026-12-09T22:55:39.743700"
+  },
+  "0175a6bbc9aa235a59494699bb719223": {
+    "company": "GitLab",
+    "title": "Quality Assurance Engineer",
+    "url": "https://job-boards.greenhouse.io/gitlab/jobs/8970804002",
+    "location": "Bangalore, India",
+    "filter_reason": "no seniority indicator \u2014 included by default",
+    "first_seen": "2026-12-09T22:55:39.744042"
+  },
+  "45c26929ddd3dc758564de8b89961127": {
+    "company": "Replit",
+    "title": "Social Media Content Strategist - IG (Contract)",
+    "url": "https://jobs.ashbyhq.com/replit/28a86e74-7c8e-48e5-971f-2aaac6a2e420",
+    "location": "Foster City, CA",
+    "filter_reason": "no seniority indicator \u2014 included by default",
+    "first_seen": "2026-12-09T22:55:40.298417"
+  },
+  "ea8aeb7463361e1c26a8c0655a447688": {
+    "company": "Tanium",
+    "title": "GL Accountant (Junior/Regular)",
+    "url": "https://job-boards.greenhouse.io/tanium/jobs/8447668",
+    "location": "Krakow, Poland (Hybrid)",
+    "filter_reason": "title match: 'junior'",
+    "first_seen": "2026-12-09T22:55:41.150388"
+  },
+  "96eb8574cfc235f3a0d9483cf5de4de6": {
+    "company": "Coinbase",
+    "title": "Site Reliability Engineer",
+    "url": "https://www.coinbase.com/careers/positions/8460910?gh_jid=8460910",
+    "location": "Remote - USA",
+    "filter_reason": "no seniority indicator \u2014 included by default",
+    "first_seen": "2026-12-09T22:55:46.131157"
+  },
+  "45c06f48e10bf39eef1411d8f41c9468": {
+    "company": "EarnIn",
+    "title": "Business Development Representative II",
+    "url": "https://job-boards.greenhouse.io/earnin/jobs/8458863",
+    "location": "Mountain View, US",
+    "filter_reason": "no seniority indicator \u2014 included by default",
+    "first_seen": "2026-12-09T22:55:48.051846"
+  },
+  "b41850eb3990706375b407194a58fcca": {
+    "company": "Stripe",
+    "title": "Account Executive Product, Fraud & Risk (China Market)",
+    "url": "https://stripe.com/jobs/search?gh_jid=8355357",
+    "location": "Singapore",
+    "filter_reason": "no seniority indicator \u2014 included by default",
+    "first_seen": "2026-12-09T22:55:50.435103"
+  },
+  "7d53457139ac75f4a0353c943020f5c4": {
+    "company": "Stripe",
+    "title": "Account Executive, SMB (DACH)",
+    "url": "https://stripe.com/jobs/search?gh_jid=8213057",
+    "location": "Dublin",
+    "filter_reason": "no seniority indicator \u2014 included by default",
+    "first_seen": "2026-12-09T22:55:50.435342"
+  },
+  "2eb7462cd317f5104bc0ac243e4f4157": {
+    "company": "Stripe",
+    "title": "Technical Recruiter (Fixed Term Contract)",
+    "url": "https://stripe.com/jobs/search?gh_jid=8163183",
+    "location": "TOR",
+    "filter_reason": "no seniority indicator \u2014 included by default",
+    "first_seen": "2026-12-09T22:55:50.441186"
+  },
+  "13227d2485a7157be0c5f92f770e8adf": {
+    "company": "Stripe",
+    "title": "Treasury Specialist, Digital Assets",
+    "url": "https://stripe.com/jobs/search?gh_jid=8467481",
+    "location": "NYC",
+    "filter_reason": "no seniority indicator \u2014 included by default",
+    "first_seen": "2026-12-09T22:55:50.441291"
   }
 }
