@@ -58397,5 +58397,85 @@
     "location": "US - San Francisco, Seattle, New York City",
     "filter_reason": "no seniority indicator \u2014 included by default",
     "first_seen": "2026-12-08T22:48:06.164168"
+  },
+  "acfb2cc250e87919836ef3bc59591466": {
+    "company": "Braintrust",
+    "title": "GTM Recruiter",
+    "url": "https://jobs.ashbyhq.com/Braintrust/838acd20-0881-476d-b09d-568ef52cfdf1",
+    "location": "San Francisco",
+    "filter_reason": "no seniority indicator \u2014 included by default",
+    "first_seen": "2026-12-09T07:19:46.696927"
+  },
+  "1ab23e3bb436d4472354baee7513258b": {
+    "company": "Northwood Space",
+    "title": "Mechanical Engineer",
+    "url": "https://jobs.ashbyhq.com/northwoodspace/25a12b5d-c779-4ce5-8a8d-ed6c25d8b84e",
+    "location": "Torrance, CA",
+    "filter_reason": "no seniority indicator \u2014 included by default",
+    "first_seen": "2026-12-09T07:19:55.158564"
+  },
+  "33777de3ba9ccea72fb709684936fca4": {
+    "company": "Databricks",
+    "title": "Enterprise Account Executive - FSI",
+    "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=6776569002",
+    "location": "Tokyo, Japan",
+    "filter_reason": "no seniority indicator \u2014 included by default",
+    "first_seen": "2026-12-09T07:20:13.512825"
+  },
+  "e2088ca5b3ce67ebe4492c88218ecaa8": {
+    "company": "Databricks",
+    "title": "Enterprise Account Executive - Hunter (New Logo)",
+    "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8294402002",
+    "location": "Japan",
+    "filter_reason": "no seniority indicator \u2014 included by default",
+    "first_seen": "2026-12-09T07:20:13.512880"
+  },
+  "a8472624788c657509982b0a9f14145b": {
+    "company": "GitLab",
+    "title": "Associate Backend Engineer",
+    "url": "https://job-boards.greenhouse.io/gitlab/jobs/8955474002",
+    "location": "Remote, United Kingdom",
+    "filter_reason": "title match: 'associate'",
+    "first_seen": "2026-12-09T07:20:19.307611"
+  },
+  "120e14362410ad495bda797efc4f3cf1": {
+    "company": "GitLab",
+    "title": "Intermediate Backend Engineer",
+    "url": "https://job-boards.greenhouse.io/gitlab/jobs/8955470002",
+    "location": "Remote, United Kingdom",
+    "filter_reason": "no seniority indicator \u2014 included by default",
+    "first_seen": "2026-12-09T07:20:19.308036"
+  },
+  "66bce2328d467997373f8b5eb0c97103": {
+    "company": "GitLab",
+    "title": "Intermediate Backend Engineer",
+    "url": "https://job-boards.greenhouse.io/gitlab/jobs/8973111002",
+    "location": "Remote, United Kingdom",
+    "filter_reason": "no seniority indicator \u2014 included by default",
+    "first_seen": "2026-12-09T07:20:19.308052"
+  },
+  "790c678eb45c1cda057a5184ecae6a4d": {
+    "company": "GitLab",
+    "title": "Intermediate Backend Engineer",
+    "url": "https://job-boards.greenhouse.io/gitlab/jobs/8955478002",
+    "location": "Remote, Poland",
+    "filter_reason": "no seniority indicator \u2014 included by default",
+    "first_seen": "2026-12-09T07:20:19.308081"
+  },
+  "3b0d16a6cacf2e72bbbd71f751de2c0b": {
+    "company": "Stripe",
+    "title": "Account Executive Product, Crypto/Stablecoins - Hunter",
+    "url": "https://stripe.com/jobs/search?gh_jid=8412983",
+    "location": "SF, NYC",
+    "filter_reason": "no seniority indicator \u2014 included by default",
+    "first_seen": "2026-12-09T07:20:29.181709"
+  },
+  "0fe3c72580f681a4b51d2b9922794dc8": {
+    "company": "Stripe",
+    "title": "Account Executive Product, Crypto/Stablecoins - Hunter",
+    "url": "https://stripe.com/jobs/search?gh_jid=8412977",
+    "location": "NYC, SF",
+    "filter_reason": "no seniority indicator \u2014 included by default",
+    "first_seen": "2026-12-09T07:20:29.181733"
   }
 }
