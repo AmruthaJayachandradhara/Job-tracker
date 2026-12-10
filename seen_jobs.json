@@ -58669,5 +58669,93 @@
     "location": "NYC",
     "filter_reason": "no seniority indicator \u2014 included by default",
     "first_seen": "2026-12-09T22:55:50.441291"
+  },
+  "a13810a355c71a674250addd7e16d73b": {
+    "company": "Listen Labs",
+    "title": "Founding Research Scientist, Human Simulation",
+    "url": "https://jobs.ashbyhq.com/listenlabs/90e5273e-d48e-4775-9e00-20ef7ae268e7",
+    "location": "San Francisco, CA",
+    "filter_reason": "no seniority indicator \u2014 included by default",
+    "first_seen": "2026-12-10T10:57:38.995922"
+  },
+  "1cb4e08de8c790df56e04490c20e41e1": {
+    "company": "EarnIn",
+    "title": "Business Development Representative",
+    "url": "https://job-boards.greenhouse.io/earnin/jobs/8458863",
+    "location": "Mountain View, US",
+    "filter_reason": "no seniority indicator \u2014 included by default",
+    "first_seen": "2026-12-10T10:58:08.927513"
+  },
+  "ddf7926453de3a6ad8b5f67e11d03911": {
+    "company": "Stripe",
+    "title": "Account Executive Product (Billing) - China",
+    "url": "https://stripe.com/jobs/search?gh_jid=8416478",
+    "location": "Singapore",
+    "filter_reason": "no seniority indicator \u2014 included by default",
+    "first_seen": "2026-12-10T10:58:10.928716"
+  },
+  "0620ad9e4b4d35c857dfde168b664a45": {
+    "company": "Stripe",
+    "title": "Account Executive , Startups - Hunter ",
+    "url": "https://stripe.com/jobs/search?gh_jid=8413509",
+    "location": "Chicago",
+    "filter_reason": "no seniority indicator \u2014 included by default",
+    "first_seen": "2026-12-10T10:58:10.929250"
+  },
+  "814ba9abc2c272b5d77403cf1e9570aa": {
+    "company": "Stripe",
+    "title": "Data Insights Specialist",
+    "url": "https://stripe.com/jobs/search?gh_jid=8352145",
+    "location": "Bangalore ",
+    "filter_reason": "no seniority indicator \u2014 included by default",
+    "first_seen": "2026-12-10T10:58:10.930073"
+  },
+  "6004067ec7fbf89af563f887ce69790c": {
+    "company": "Stripe",
+    "title": "People Support Associate (Core Ops)",
+    "url": "https://stripe.com/jobs/search?gh_jid=8447255",
+    "location": "Bangalore",
+    "filter_reason": "title match: 'associate'",
+    "first_seen": "2026-12-10T10:58:10.932233"
+  },
+  "266a90f28fc2ffd88078c2ccb5cd42a7": {
+    "company": "Stripe",
+    "title": "People Support Associate (Recruitment Coordination)",
+    "url": "https://stripe.com/jobs/search?gh_jid=8447243",
+    "location": "Bengaluru",
+    "filter_reason": "title match: 'associate'",
+    "first_seen": "2026-12-10T10:58:10.932244"
+  },
+  "f817de2de55763189538a8cb3cb90dba": {
+    "company": "Stripe",
+    "title": "People Support Associate (Talent Mobility)",
+    "url": "https://stripe.com/jobs/search?gh_jid=8447237",
+    "location": "Bengaluru",
+    "filter_reason": "title match: 'associate'",
+    "first_seen": "2026-12-10T10:58:10.932253"
+  },
+  "180020cc16f7d319716ac187a8dc71d1": {
+    "company": "Stripe",
+    "title": "Strategic Account Executive, AI Startups - Grower",
+    "url": "https://stripe.com/jobs/search?gh_jid=8383698",
+    "location": "San Francisco",
+    "filter_reason": "no seniority indicator \u2014 included by default",
+    "first_seen": "2026-12-10T10:58:10.934557"
+  },
+  "76cb950aad9361cf6d07072e6ce861d1": {
+    "company": "Stripe",
+    "title": "Strategic Account Executive, Startups - Grower",
+    "url": "https://stripe.com/jobs/search?gh_jid=8280266",
+    "location": "San Francisco",
+    "filter_reason": "no seniority indicator \u2014 included by default",
+    "first_seen": "2026-12-10T10:58:10.934591"
+  },
+  "f5e17dfb87029dd516cc641e8b8a0014": {
+    "company": "Carta",
+    "title": "Junior Paralegal, Compliance",
+    "url": "https://job-boards.greenhouse.io/carta/jobs/8231365003",
+    "location": "Hamilton, NJ; Seattle,WA",
+    "filter_reason": "title match: 'junior'",
+    "first_seen": "2026-12-10T10:58:12.854286"
   }
 }
