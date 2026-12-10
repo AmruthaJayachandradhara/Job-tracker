@@ -1,4 +1,4 @@
-# 🚀 Job Tracker Bot
+# Job Tracker Bot
 
 Automatically checks **75 startup/tech company** career pages every hour and emails new job postings to `jobnotif27@gmail.com`.
 
@@ -10,7 +10,7 @@ Gumloop, Braintrust, Render, Basis, Emergent, Paraform, Fieldguide, Cape, Kai Se
 
 ---
 
-## ⚙️ Setup Instructions
+## Setup Instructions
 
 ### Step 1: Fork / Push to your GitHub
 Push this entire repository to your GitHub account (`AmruthaJayachandradhara`).
@@ -39,7 +39,7 @@ In your GitHub repo, go to **Settings → Secrets and variables → Actions → 
 
 ---
 
-## 🔧 How It Works
+## How It Works
 
 ```
 Every Hour (GitHub Actions)
@@ -53,7 +53,7 @@ Every Hour (GitHub Actions)
          └── Updates seen_jobs.json and commits back to repo
 ```
 
-## 📁 File Structure
+##  File Structure
 
 ```
 job-tracker/
@@ -67,7 +67,7 @@ job-tracker/
 └── README.md
 ```
 
-## ➕ Adding More Companies
+##  Adding More Companies
 
 Edit `scripts/check_jobs.py` and add to the `COMPANIES` list:
 ```python
