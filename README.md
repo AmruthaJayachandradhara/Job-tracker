@@ -4,7 +4,7 @@ Automatically checks **75 startup/tech company** career pages every hour and ema
 
 ---
 
-## 📋 Companies Tracked
+##  Companies Tracked
 
 Gumloop, Braintrust, Render, Basis, Emergent, Paraform, Fieldguide, Cape, Kai Security, Zafran, WitnessAI, Zocks, Pomelo Care, Tandem, Doctronic, Northwood Space, Overland AI, Articul8 AI, Freeform, Listen Labs, Spade, Ostro, Hydra Host, BreezeBio, Jump, Eight Sleep, Profound, Encord, Novig, Guidde, UniUni, ORO Labs, Aalyria, Nominal, Nitra, Dwelly, IDfy, Axiamatic, Juicebox, KAST, ChipAgents, Isembard, Mesh Optical Technologies, Salma Health, Databricks, MotherDuck, HashiCorp, Temporal, Fivetran, dbt Labs, ClickUp, Dialpad, Illumio, GitLab, Replit, Tanium, Cursor, Sentry, Vanta, Kong, Hex, Wiz, Anchorage Digital, Coinbase, Mercury, SpotOn, EarnIn, Affirm, Stripe, Gusto, Aptos, Carta, Check, Plaid, Ramp
 
