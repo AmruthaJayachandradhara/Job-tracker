@@ -58917,5 +58917,173 @@
     "location": "Atlanta, GA - Hybrid; Denver, CO - Hybrid",
     "filter_reason": "no seniority indicator \u2014 included by default",
     "first_seen": "2026-12-11T04:06:26.183418"
+  },
+  "6f6c6352b0bbb7d305954e91a57d65c5": {
+    "company": "Northwood Space",
+    "title": "Infrastructure Engineer, Cloud (Platform)",
+    "url": "https://jobs.ashbyhq.com/northwoodspace/39d7a585-76f5-4c39-9a5a-b4e8002cdd43",
+    "location": "Torrance, CA",
+    "filter_reason": "no seniority indicator \u2014 included by default",
+    "first_seen": "2026-12-11T21:33:50.995581"
+  },
+  "3ba4e015bdbf000844264649c1a2d9c8": {
+    "company": "Northwood Space",
+    "title": "Workplace Operations Coordinator",
+    "url": "https://jobs.ashbyhq.com/northwoodspace/58cd9826-9a21-43d6-8dce-14544d452ccb",
+    "location": "Torrance, CA",
+    "filter_reason": "no seniority indicator \u2014 included by default",
+    "first_seen": "2026-12-11T21:33:50.995682"
+  },
+  "5eae3a3aba9f3a8614063c597e84a7d7": {
+    "company": "Northwood Space",
+    "title": "Infrastructure Engineer, Edge/Onprem (Platform)",
+    "url": "https://jobs.ashbyhq.com/northwoodspace/fb30ca50-20f9-4d2c-bb99-6687eaf519ed",
+    "location": "Washington D.C.",
+    "filter_reason": "no seniority indicator \u2014 included by default",
+    "first_seen": "2026-12-11T21:33:50.995705"
+  },
+  "1820122af5516bd25f579fbada0b1e03": {
+    "company": "Northwood Space",
+    "title": "Network Engineer (Platform)",
+    "url": "https://jobs.ashbyhq.com/northwoodspace/1d6dacd1-7378-47e8-9122-b8ba19679beb",
+    "location": "Torrance, CA",
+    "filter_reason": "no seniority indicator \u2014 included by default",
+    "first_seen": "2026-12-11T21:33:50.995712"
+  },
+  "68ea3eef50e67182f5c1b9f5c32cc90f": {
+    "company": "Spade",
+    "title": "Customer Performance Analyst",
+    "url": "https://jobs.ashbyhq.com/spade/68f9bc4d-c303-4170-b54a-718f947b0374",
+    "location": "New York, NY",
+    "filter_reason": "no seniority indicator \u2014 included by default",
+    "first_seen": "2026-12-11T21:33:53.924441"
+  },
+  "5b2f9bf7637103b1b0bc12b66770af8c": {
+    "company": "Encord",
+    "title": "Revenue Associate, RevOps",
+    "url": "https://jobs.ashbyhq.com/encord/b996a718-6dc2-4255-b76c-2b7deeb985da",
+    "location": "San Francisco",
+    "filter_reason": "title match: 'associate'",
+    "first_seen": "2026-12-11T21:33:58.156952"
+  },
+  "5e6052405ca58bee3f624759c29cc666": {
+    "company": "Databricks",
+    "title": "Enterprise Account Executive ",
+    "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=7698278002",
+    "location": "Remote - Colorado",
+    "filter_reason": "no seniority indicator \u2014 included by default",
+    "first_seen": "2026-12-11T21:34:08.910625"
+  },
+  "5aac9129b726a11e872abd4b2f68c268": {
+    "company": "Databricks",
+    "title": "Evergreen - AI Engineer, AI FDE",
+    "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8878949002",
+    "location": "Mumbai, India",
+    "filter_reason": "no seniority indicator \u2014 included by default",
+    "first_seen": "2026-12-11T21:34:08.910854"
+  },
+  "0e25903c4be708cfc68aeaf41db21814": {
+    "company": "Databricks",
+    "title": "Evergreen - AI Engineer, AI FDE",
+    "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8878948002",
+    "location": "Bengaluru, India",
+    "filter_reason": "no seniority indicator \u2014 included by default",
+    "first_seen": "2026-12-11T21:34:08.910865"
+  },
+  "4f3a050e4f32a982c071ffa1fd053a45": {
+    "company": "Databricks",
+    "title": "Forward Deployed Engineer (FDE) ",
+    "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8876613002",
+    "location": "Remote - India",
+    "filter_reason": "no seniority indicator \u2014 included by default",
+    "first_seen": "2026-12-11T21:34:08.910994"
+  },
+  "a7fdff90ff95b0b23baf98adf6a8ba40": {
+    "company": "Databricks",
+    "title": "Geo Core Account Executive- Gaming ",
+    "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8977380002",
+    "location": "United States",
+    "filter_reason": "no seniority indicator \u2014 included by default",
+    "first_seen": "2026-12-11T21:34:08.911116"
+  },
+  "05f71586757fa7b7e04b5b34a3e25023": {
+    "company": "Databricks",
+    "title": "Lakebase Sales Specialist - Digital Natives",
+    "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8569416002",
+    "location": "California; San Francisco, California",
+    "filter_reason": "no seniority indicator \u2014 included by default",
+    "first_seen": "2026-12-11T21:34:08.911313"
+  },
+  "290e2ed1a84be4aaf4968e50a6e7751f": {
+    "company": "Databricks",
+    "title": "Sr Specialist Solutions Engineer - AI & ML",
+    "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8977871002",
+    "location": "Stockholm, Sweden",
+    "filter_reason": "no seniority indicator \u2014 included by default",
+    "first_seen": "2026-12-11T21:34:08.915068"
+  },
+  "56b68e2b72bcbc04518978846676f192": {
+    "company": "Tanium",
+    "title": "Sales Development Representative with Dutch",
+    "url": "https://job-boards.greenhouse.io/tanium/jobs/8457912",
+    "location": "Munich, Germany; Paris, France (Hybrid); Reading, UK (Hybrid)",
+    "filter_reason": "no seniority indicator \u2014 included by default",
+    "first_seen": "2026-12-11T21:34:16.389743"
+  },
+  "fa255335a059acd5874b8d1cd1b575b2": {
+    "company": "Hex",
+    "title": "Marketing Systems",
+    "url": "https://jobs.ashbyhq.com/hex/874e9a93-d84f-41ed-8cc6-87ce0e3bb612",
+    "location": "Remote - US",
+    "filter_reason": "no seniority indicator \u2014 included by default",
+    "first_seen": "2026-12-11T21:34:19.404798"
+  },
+  "725beca0f863dc23602de22e125713d3": {
+    "company": "Coinbase",
+    "title": "Security Engineer, Infrastructure",
+    "url": "https://www.coinbase.com/careers/positions/8464961?gh_jid=8464961",
+    "location": "Remote - USA",
+    "filter_reason": "no seniority indicator \u2014 included by default",
+    "first_seen": "2026-12-11T21:34:21.365633"
+  },
+  "5b519ef993db7008974463683b982365": {
+    "company": "Affirm",
+    "title": "Client Success Support Specialist II",
+    "url": "https://job-boards.greenhouse.io/affirm/jobs/8219403003",
+    "location": "Remote US",
+    "filter_reason": "no seniority indicator \u2014 included by default",
+    "first_seen": "2026-12-11T21:34:24.088594"
+  },
+  "9f09b6b4f3b18a7adc8d6d77897d47e8": {
+    "company": "Affirm",
+    "title": "Social Media Specialist - Community, Early Career (SF)",
+    "url": "https://job-boards.greenhouse.io/affirm/jobs/8228810003",
+    "location": "San Francisco, California, United States",
+    "filter_reason": "title match: 'early career'",
+    "first_seen": "2026-12-11T21:34:24.089705"
+  },
+  "42b14b50eae14674d8484f50f3b2c707": {
+    "company": "Stripe",
+    "title": "Enterprise Account Executive: Hunter - French Speaking ",
+    "url": "https://stripe.com/jobs/search?gh_jid=8284983",
+    "location": "Paris",
+    "filter_reason": "no seniority indicator \u2014 included by default",
+    "first_seen": "2026-12-11T21:34:25.036015"
+  },
+  "1fb8e8f8c84c79531714f131d03f9fa6": {
+    "company": "Stripe",
+    "title": "People Systems Recruiting Administrator",
+    "url": "https://stripe.com/jobs/search?gh_jid=8469541",
+    "location": "US - Remote",
+    "filter_reason": "no seniority indicator \u2014 included by default",
+    "first_seen": "2026-12-11T21:34:25.037621"
+  },
+  "ddcd4206cc19a4ef57e1c2fdb6869e62": {
+    "company": "Gusto",
+    "title": "Revenue Data Scientist",
+    "url": "https://job-boards.greenhouse.io/gusto/jobs/8039553",
+    "location": "Denver, CO - Hybrid; New York, NY - Hybrid; San Francisco, CA - Hybrid",
+    "filter_reason": "no seniority indicator \u2014 included by default",
+    "first_seen": "2026-12-11T21:34:25.779060"
   }
 }
