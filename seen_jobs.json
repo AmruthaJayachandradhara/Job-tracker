@@ -58757,5 +58757,165 @@
     "location": "Hamilton, NJ; Seattle,WA",
     "filter_reason": "title match: 'junior'",
     "first_seen": "2026-12-10T10:58:12.854286"
+  },
+  "a27733180942384f7f61503125a92bd2": {
+    "company": "Northwood Space",
+    "title": "Software Engineer, Network (Platform)",
+    "url": "https://jobs.ashbyhq.com/northwoodspace/4e95e2ce-ec1f-4de5-8a53-56e70bca487c",
+    "location": "Washington D.C.",
+    "filter_reason": "no seniority indicator \u2014 included by default",
+    "first_seen": "2026-12-11T04:05:52.706793"
+  },
+  "0655aab557a28e3062a6199a95d6c68e": {
+    "company": "Databricks",
+    "title": "Enterprise Account Executive - RCT Vertical ",
+    "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=7698278002",
+    "location": "Remote - Colorado",
+    "filter_reason": "no seniority indicator \u2014 included by default",
+    "first_seen": "2026-12-11T04:06:09.645133"
+  },
+  "9f0aabb029fc7c7fa6e43f7fbed0ac3f": {
+    "company": "Databricks",
+    "title": "Strategic Core Account Executive, Financial Services",
+    "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8365592002",
+    "location": "Sao Paulo, Brazil",
+    "filter_reason": "no seniority indicator \u2014 included by default",
+    "first_seen": "2026-12-11T04:06:09.651234"
+  },
+  "1929d4a170bda1de3328f35e50fd975a": {
+    "company": "Dialpad",
+    "title": "Account Executive, Mid-Market",
+    "url": "https://job-boards.greenhouse.io/dialpad/jobs/8968643002",
+    "location": "Tempe, US",
+    "filter_reason": "no seniority indicator \u2014 included by default",
+    "first_seen": "2026-12-11T04:06:14.154566"
+  },
+  "afb7f1bc0e7f3b2c2c70537dfd0a0ca7": {
+    "company": "GitLab",
+    "title": "Strategic Account Executive - SoCal  ",
+    "url": "https://job-boards.greenhouse.io/gitlab/jobs/8976511002",
+    "location": "Remote, United States",
+    "filter_reason": "no seniority indicator \u2014 included by default",
+    "first_seen": "2026-12-11T04:06:15.627720"
+  },
+  "a5f40e154182ce0279b1f124220ef824": {
+    "company": "Tanium",
+    "title": "Enterprise Services Engineer",
+    "url": "https://job-boards.greenhouse.io/tanium/jobs/8301345",
+    "location": "Osaka, Japan ; Tokyo, Japan",
+    "filter_reason": "no seniority indicator \u2014 included by default",
+    "first_seen": "2026-12-11T04:06:16.998560"
+  },
+  "716b8985c7a5880a5f699dea7623a814": {
+    "company": "Tanium",
+    "title": "Sales Development Representative",
+    "url": "https://job-boards.greenhouse.io/tanium/jobs/8439623",
+    "location": "Singapore, Singapore",
+    "filter_reason": "no seniority indicator \u2014 included by default",
+    "first_seen": "2026-12-11T04:06:16.998737"
+  },
+  "f4f6cb62b4059ca585db5d35cc2b48d7": {
+    "company": "Hex",
+    "title": "Marketing Technology Systems",
+    "url": "https://jobs.ashbyhq.com/hex/874e9a93-d84f-41ed-8cc6-87ce0e3bb612",
+    "location": "Remote - US",
+    "filter_reason": "no seniority indicator \u2014 included by default",
+    "first_seen": "2026-12-11T04:06:19.761519"
+  },
+  "cd0ed60fbf8189f89a320f5d6bcff66a": {
+    "company": "Coinbase",
+    "title": "Network Engineer",
+    "url": "https://www.coinbase.com/careers/positions/8474238?gh_jid=8474238",
+    "location": "Remote - USA",
+    "filter_reason": "no seniority indicator \u2014 included by default",
+    "first_seen": "2026-12-11T04:06:21.767067"
+  },
+  "86fe9b88d2d8f7afca3d029300418241": {
+    "company": "Stripe",
+    "title": "Account Executive, Enterprise - Hunter",
+    "url": "https://stripe.com/jobs/search?gh_jid=8110261",
+    "location": "San Francisco, Seattle, Remote",
+    "filter_reason": "no seniority indicator \u2014 included by default",
+    "first_seen": "2026-12-11T04:06:25.501775"
+  },
+  "af4b83965fda312fa16a3a371b72437b": {
+    "company": "Stripe",
+    "title": "Account Executive, Enterprise Marketplaces (Grower)",
+    "url": "https://stripe.com/jobs/search?gh_jid=8431965",
+    "location": "Remote",
+    "filter_reason": "no seniority indicator \u2014 included by default",
+    "first_seen": "2026-12-11T04:06:25.501875"
+  },
+  "e9a15dda004e6bea96d679e951c25af6": {
+    "company": "Stripe",
+    "title": "Account Executive, Product - Issuing & Treasury (Hunter) ",
+    "url": "https://stripe.com/jobs/search?gh_jid=8413289",
+    "location": "San Francisco, NYC",
+    "filter_reason": "no seniority indicator \u2014 included by default",
+    "first_seen": "2026-12-11T04:06:25.502308"
+  },
+  "e6506213dceadedcbcb78b7673aee910": {
+    "company": "Stripe",
+    "title": "Account Executive, Product (Payouts Velocity Lifecycle) ",
+    "url": "https://stripe.com/jobs/search?gh_jid=8467498",
+    "location": "New York, South San Francisco",
+    "filter_reason": "no seniority indicator \u2014 included by default",
+    "first_seen": "2026-12-11T04:06:25.502354"
+  },
+  "67d1d838d9c242f105e16d7e1d536fb8": {
+    "company": "Stripe",
+    "title": "Account Executive, Startups - Existing Business (English speaking)",
+    "url": "https://stripe.com/jobs/search?gh_jid=8319491",
+    "location": "Dublin",
+    "filter_reason": "no seniority indicator \u2014 included by default",
+    "first_seen": "2026-12-11T04:06:25.502676"
+  },
+  "cef73da41b3b391e3cacbb50b61ca0ef": {
+    "company": "Stripe",
+    "title": "Fraud Operations Associate",
+    "url": "https://stripe.com/jobs/search?gh_jid=7651078",
+    "location": "Mexico City",
+    "filter_reason": "title match: 'associate'",
+    "first_seen": "2026-12-11T04:06:25.504190"
+  },
+  "b23cddf9d7e8186e471cbcf8d9e6791d": {
+    "company": "Stripe",
+    "title": "Recruiting Biz Ops - Business Analyst",
+    "url": "https://stripe.com/jobs/search?gh_jid=8404120",
+    "location": "US-Remote, Chicago, Atlanta",
+    "filter_reason": "no seniority indicator \u2014 included by default",
+    "first_seen": "2026-12-11T04:06:25.506430"
+  },
+  "9cc2b23eb3fe51941da20fede329af77": {
+    "company": "Stripe",
+    "title": "Risk Operations Analyst",
+    "url": "https://stripe.com/jobs/search?gh_jid=8175824",
+    "location": "Chicago, Atlanta, US-Remote, Toro",
+    "filter_reason": "no seniority indicator \u2014 included by default",
+    "first_seen": "2026-12-11T04:06:25.506536"
+  },
+  "cba30a86275e09059aa99a3eaf1d9dd1": {
+    "company": "Gusto",
+    "title": "Benefits Account Executive I, Broker Sales",
+    "url": "https://job-boards.greenhouse.io/gusto/jobs/8474273",
+    "location": "Denver, CO - Hybrid",
+    "filter_reason": "no seniority indicator \u2014 included by default",
+    "first_seen": "2026-12-11T04:06:26.183380"
+  },
+  "6a81f7b87b00fe19fb08a96aca8038fa": {
+    "company": "Gusto",
+    "title": "Benefits Account Executive II, Broker Sales",
+    "url": "https://job-boards.greenhouse.io/gusto/jobs/8474251",
+    "location": "Denver, CO - Hybrid",
+    "filter_reason": "no seniority indicator \u2014 included by default",
+    "first_seen": "2026-12-11T04:06:26.183405"
+  },
+  "102551702bc03e649ad06b4a2832b603": {
+    "company": "Gusto",
+    "title": "Benefits Account Executive I, New Plans",
+    "url": "https://job-boards.greenhouse.io/gusto/jobs/8474301",
+    "location": "Atlanta, GA - Hybrid; Denver, CO - Hybrid",
+    "filter_reason": "no seniority indicator \u2014 included by default",
+    "first_seen": "2026-12-11T04:06:26.183418"
   }
 }
