@@ -59085,5 +59085,29 @@
     "location": "Denver, CO - Hybrid; New York, NY - Hybrid; San Francisco, CA - Hybrid",
     "filter_reason": "no seniority indicator \u2014 included by default",
     "first_seen": "2026-12-11T21:34:25.779060"
+  },
+  "a0dc1d1863f898374dbbde37bf8e7b4c": {
+    "company": "Tanium",
+    "title": "Sales Development Representative - FED",
+    "url": "https://job-boards.greenhouse.io/tanium/jobs/8369411",
+    "location": "Addison, TX",
+    "filter_reason": "no seniority indicator \u2014 included by default",
+    "first_seen": "2026-12-12T11:36:28.778441"
+  },
+  "72f6278ffb6b8e6e1d347196c6798649": {
+    "company": "Coinbase",
+    "title": "Specialist, Custody Product Operations",
+    "url": "https://www.coinbase.com/careers/positions/8477722?gh_jid=8477722",
+    "location": "Remote - USA",
+    "filter_reason": "no seniority indicator \u2014 included by default",
+    "first_seen": "2026-12-12T11:36:33.646526"
+  },
+  "63e699b3383004e4285be1b78f69bd93": {
+    "company": "Coinbase",
+    "title": "Technology Controls Analyst",
+    "url": "https://www.coinbase.com/careers/positions/8464288?gh_jid=8464288",
+    "location": "Remote - USA",
+    "filter_reason": "no seniority indicator \u2014 included by default",
+    "first_seen": "2026-12-12T11:36:33.646835"
   }
 }
