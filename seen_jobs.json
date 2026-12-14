@@ -59109,5 +59109,13 @@
     "location": "Remote - USA",
     "filter_reason": "no seniority indicator \u2014 included by default",
     "first_seen": "2026-12-12T11:36:33.646835"
+  },
+  "997d9eb129772b42b8bd0227b961ead5": {
+    "company": "Stripe",
+    "title": "Account Executive Product (Billing) - China Market",
+    "url": "https://stripe.com/jobs/search?gh_jid=8416478",
+    "location": "Singapore",
+    "filter_reason": "no seniority indicator \u2014 included by default",
+    "first_seen": "2026-12-14T08:23:23.369589"
   }
 }
