@@ -59653,5 +59653,101 @@
     "location": "Dublin",
     "filter_reason": "no seniority indicator \u2014 included by default",
     "first_seen": "2026-12-16T12:59:14.936015"
+  },
+  "cc7861cf099a466c6ddffbb070185d64": {
+    "company": "Novig",
+    "title": "Recruiter",
+    "url": "https://jobs.ashbyhq.com/novig/374e930e-bc68-46f9-b28d-6f99c54b49e7",
+    "location": "New York",
+    "filter_reason": "no seniority indicator \u2014 included by default",
+    "first_seen": "2026-12-16T21:31:12.612976"
+  },
+  "69ea93b379f0f3959b8f059becd462bb": {
+    "company": "Databricks",
+    "title": "Account Executive - Digital Native",
+    "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8910832002",
+    "location": "Seoul, South Korea",
+    "filter_reason": "no seniority indicator \u2014 included by default",
+    "first_seen": "2026-12-16T21:31:23.371795"
+  },
+  "33e8b54dec37ff1657574971800ca61b": {
+    "company": "Databricks",
+    "title": "AI Forward Deployed Engineer (AI FDE - All levels)",
+    "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8927179002",
+    "location": "London, United Kingdom",
+    "filter_reason": "no seniority indicator \u2014 included by default",
+    "first_seen": "2026-12-16T21:31:23.371939"
+  },
+  "13550ab63fd1eabb13ac367d6b720913": {
+    "company": "Databricks",
+    "title": "Technical Insider Risk Investigator",
+    "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8987604002",
+    "location": "San Francisco, California",
+    "filter_reason": "no seniority indicator \u2014 included by default",
+    "first_seen": "2026-12-16T21:31:23.379014"
+  },
+  "d98dc68f956a48e3499e218074e232d9": {
+    "company": "Fivetran",
+    "title": "Deal Strategist",
+    "url": "https://www.fivetran.com/careers/job?gh_jid=8233130003",
+    "location": "Oakland, California, United States, AMER",
+    "filter_reason": "no seniority indicator \u2014 included by default",
+    "first_seen": "2026-12-16T21:31:26.165748"
+  },
+  "566f43e01c5ee6b03229c97409394ed4": {
+    "company": "GitLab",
+    "title": "Strategic Account Executive, France",
+    "url": "https://job-boards.greenhouse.io/gitlab/jobs/8972130002",
+    "location": "Remote, France",
+    "filter_reason": "no seniority indicator \u2014 included by default",
+    "first_seen": "2026-12-16T21:31:29.401102"
+  },
+  "8485f70604f685bce11f7bc685d9cd39": {
+    "company": "Stripe",
+    "title": "Account Executive, Enterprise Platforms, Grower",
+    "url": "https://stripe.com/jobs/search?gh_jid=8336057",
+    "location": "New York, NY; Chicago, IL",
+    "filter_reason": "no seniority indicator \u2014 included by default",
+    "first_seen": "2026-12-16T21:31:39.282394"
+  },
+  "480b72fb795126931984a6e716410961": {
+    "company": "Stripe",
+    "title": "Account Executive, Hunter (Stripe Crypto)",
+    "url": "https://stripe.com/jobs/search?gh_jid=8447251",
+    "location": "London",
+    "filter_reason": "no seniority indicator \u2014 included by default",
+    "first_seen": "2026-12-16T21:31:39.282517"
+  },
+  "1f8be7db9c3feb98eaab9706da3ad564": {
+    "company": "Stripe",
+    "title": "Account Executive, Product Sales (Terminal), Enterprise ",
+    "url": "https://stripe.com/jobs/search?gh_jid=8316059",
+    "location": "US-SF, US-NY, US-Remote",
+    "filter_reason": "no seniority indicator \u2014 included by default",
+    "first_seen": "2026-12-16T21:31:39.282983"
+  },
+  "72cfe8b199abcb376cd36cb97878e39f": {
+    "company": "Stripe",
+    "title": "Deal Strategist",
+    "url": "https://stripe.com/jobs/search?gh_jid=8387814",
+    "location": "US Remote",
+    "filter_reason": "no seniority indicator \u2014 included by default",
+    "first_seen": "2026-12-16T21:31:39.284045"
+  },
+  "e4009d95e524db0aae7b3b763919fdd9": {
+    "company": "Stripe",
+    "title": "Fraud Strategist",
+    "url": "https://stripe.com/jobs/search?gh_jid=8477968",
+    "location": "London",
+    "filter_reason": "no seniority indicator \u2014 included by default",
+    "first_seen": "2026-12-16T21:31:39.284677"
+  },
+  "766a7d99a9c96d707332a10f6977f70b": {
+    "company": "Stripe",
+    "title": "Services Consultant - Professional Services",
+    "url": "https://stripe.com/jobs/search?gh_jid=8447253",
+    "location": "Paris",
+    "filter_reason": "no seniority indicator \u2014 included by default",
+    "first_seen": "2026-12-16T21:31:39.287482"
   }
 }
