@@ -59621,5 +59621,37 @@
     "location": "San Francisco, CA - Hybrid",
     "filter_reason": "no seniority indicator \u2014 included by default",
     "first_seen": "2026-12-16T01:44:25.710537"
+  },
+  "b6c17ae39ec014a6ceeb373ce699ff6e": {
+    "company": "Databricks",
+    "title": "Finance Systems Functional SME",
+    "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8688851002",
+    "location": "Bengaluru, India",
+    "filter_reason": "no seniority indicator \u2014 included by default",
+    "first_seen": "2026-12-16T12:59:00.590107"
+  },
+  "9455cde5e6a0073aa62cc424f17e746d": {
+    "company": "GitLab",
+    "title": "Account Executive, Netherlands Public Sector",
+    "url": "https://job-boards.greenhouse.io/gitlab/jobs/8985068002",
+    "location": "Remote, Netherlands",
+    "filter_reason": "no seniority indicator \u2014 included by default",
+    "first_seen": "2026-12-16T12:59:05.903502"
+  },
+  "9fd16ae74fb2eced35eb4999b525284c": {
+    "company": "Stripe",
+    "title": "People Operations Specialist, Offboarding",
+    "url": "https://stripe.com/jobs/search?gh_jid=8438352",
+    "location": "Remote California, USA",
+    "filter_reason": "no seniority indicator \u2014 included by default",
+    "first_seen": "2026-12-16T12:59:14.934763"
+  },
+  "055f273baa7d63265c8293fa56fd90d8": {
+    "company": "Stripe",
+    "title": "Software Engineer, ProServ Operations",
+    "url": "https://stripe.com/jobs/search?gh_jid=8468513",
+    "location": "Dublin",
+    "filter_reason": "no seniority indicator \u2014 included by default",
+    "first_seen": "2026-12-16T12:59:14.936015"
   }
 }
