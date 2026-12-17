@@ -59805,5 +59805,45 @@
     "location": "Dublin",
     "filter_reason": "no seniority indicator \u2014 included by default",
     "first_seen": "2026-12-17T15:30:02.324260"
+  },
+  "1a5ee9abcfe69c0e0c045b404b2f076c": {
+    "company": "Cape",
+    "title": "Software Engineer, Backend",
+    "url": "https://jobs.ashbyhq.com/Cape/87e4fac9-9193-40d7-9b28-dbc73e55615c",
+    "location": "Hybrid: New York, NY",
+    "filter_reason": "no seniority indicator \u2014 included by default",
+    "first_seen": "2026-12-17T20:08:30.187872"
+  },
+  "a33f89bef65f9421af41569013514c8a": {
+    "company": "Northwood Space",
+    "title": "Technical Recruiter",
+    "url": "https://jobs.ashbyhq.com/northwoodspace/db623186-4ae3-40c1-9803-b5f17b05f79e",
+    "location": "Torrance, CA",
+    "filter_reason": "no seniority indicator \u2014 included by default",
+    "first_seen": "2026-12-17T20:08:34.723089"
+  },
+  "549eb9133337f83cf0011e6dee74430c": {
+    "company": "Stripe",
+    "title": "Finance & Strategy Analyst Rotational Program",
+    "url": "https://stripe.com/jobs/search?gh_jid=8325189",
+    "location": "San Francisco",
+    "filter_reason": "no seniority indicator \u2014 included by default",
+    "first_seen": "2026-12-17T20:09:07.448275"
+  },
+  "d03b36e38bcdc18889dad2660573c91e": {
+    "company": "Stripe",
+    "title": "Finance & Strategy Intern",
+    "url": "https://stripe.com/jobs/search?gh_jid=8496305",
+    "location": "San Francisco, New York",
+    "filter_reason": "title match: 'intern'",
+    "first_seen": "2026-12-17T20:09:07.448300"
+  },
+  "a877aa86c5ee0792f16d0a68741f6af4": {
+    "company": "Stripe",
+    "title": "Product Designer, Revenue",
+    "url": "https://stripe.com/jobs/search?gh_jid=8485545",
+    "location": "United States",
+    "filter_reason": "no seniority indicator \u2014 included by default",
+    "first_seen": "2026-12-17T20:09:07.450248"
   }
 }
