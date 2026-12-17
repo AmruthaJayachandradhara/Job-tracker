@@ -59773,5 +59773,37 @@
     "location": "Singapore",
     "filter_reason": "no seniority indicator \u2014 included by default",
     "first_seen": "2026-12-17T08:04:37.777535"
+  },
+  "65246764e554c9c6c0afd057dd24307e": {
+    "company": "Databricks",
+    "title": "Enterprise Account Executive, State and Local (PA/NJ)",
+    "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8989061002",
+    "location": "New Jersey; Remote - Pennsylvania",
+    "filter_reason": "no seniority indicator \u2014 included by default",
+    "first_seen": "2026-12-17T15:29:46.812241"
+  },
+  "12e6ae2b90ffcf90184f67169a44ab59": {
+    "company": "Dialpad",
+    "title": "Account Executive, Commercial",
+    "url": "https://job-boards.greenhouse.io/dialpad/jobs/8985668002",
+    "location": "Austin, US",
+    "filter_reason": "no seniority indicator \u2014 included by default",
+    "first_seen": "2026-12-17T15:29:51.030442"
+  },
+  "b110ffb9d6d10a5876da805a82c3d23e": {
+    "company": "Stripe",
+    "title": "Account Executive Product (Billing), StartUps - APAC",
+    "url": "https://stripe.com/jobs/search?gh_jid=8419947",
+    "location": "Singapore",
+    "filter_reason": "no seniority indicator \u2014 included by default",
+    "first_seen": "2026-12-17T15:30:02.321695"
+  },
+  "3002b0199ea007e256f0fa3f1625ef09": {
+    "company": "Stripe",
+    "title": "Implementation Specialist, GTM Accelerate (French Speaking)",
+    "url": "https://stripe.com/jobs/search?gh_jid=8477960",
+    "location": "Dublin",
+    "filter_reason": "no seniority indicator \u2014 included by default",
+    "first_seen": "2026-12-17T15:30:02.324260"
   }
 }
