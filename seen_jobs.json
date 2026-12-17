@@ -59749,5 +59749,21 @@
     "location": "Paris",
     "filter_reason": "no seniority indicator \u2014 included by default",
     "first_seen": "2026-12-16T21:31:39.287482"
+  },
+  "14352eaf1d51ccbc6ec3349a259c1869": {
+    "company": "Fivetran",
+    "title": "Deal Strategist",
+    "url": "https://www.fivetran.com/careers/job?gh_jid=8237430003",
+    "location": "Denver, Colorado, United States, AMER",
+    "filter_reason": "no seniority indicator \u2014 included by default",
+    "first_seen": "2026-12-17T01:58:47.370138"
+  },
+  "783f3687c3db2cb78a5eed432f3fc719": {
+    "company": "Stripe",
+    "title": "Account Executive, Enterprise (Grower)",
+    "url": "https://stripe.com/jobs/search?gh_jid=8470912",
+    "location": "Chicago",
+    "filter_reason": "no seniority indicator \u2014 included by default",
+    "first_seen": "2026-12-17T01:58:59.960268"
   }
 }
