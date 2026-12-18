@@ -59869,5 +59869,21 @@
     "location": "Hamilton, NJ; Seattle,WA",
     "filter_reason": "title match: 'junior'",
     "first_seen": "2026-12-18T00:01:20.001441"
+  },
+  "4b771ed5e6f833903a759c6a4a3edede": {
+    "company": "GitLab",
+    "title": "Intermediate Backend Engineer (Python), AI Platform: Evaluations",
+    "url": "https://job-boards.greenhouse.io/gitlab/jobs/8973357002",
+    "location": "Remote, Canada; Remote, United States",
+    "filter_reason": "no seniority indicator \u2014 included by default",
+    "first_seen": "2026-12-18T13:30:28.975436"
+  },
+  "e686e2db835f714e629bc6fa9a80315e": {
+    "company": "Stripe",
+    "title": "Business Systems Engineer, ProServ Operations",
+    "url": "https://stripe.com/jobs/search?gh_jid=8468513",
+    "location": "Dublin",
+    "filter_reason": "no seniority indicator \u2014 included by default",
+    "first_seen": "2026-12-18T13:30:38.451320"
   }
 }
