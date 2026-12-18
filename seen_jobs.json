@@ -59845,5 +59845,29 @@
     "location": "United States",
     "filter_reason": "no seniority indicator \u2014 included by default",
     "first_seen": "2026-12-17T20:09:07.450248"
+  },
+  "d86dd61509a6d140f69bc30a44cc62ff": {
+    "company": "Coinbase",
+    "title": "Inbound Specialist II, Premium & Wealth",
+    "url": "https://www.coinbase.com/careers/positions/8499597?gh_jid=8499597",
+    "location": "Charlotte, NC",
+    "filter_reason": "no seniority indicator \u2014 included by default",
+    "first_seen": "2026-12-18T00:01:04.033829"
+  },
+  "a06abe1471ac724c03e55e2013b9439b": {
+    "company": "Gusto",
+    "title": "Client Platform Engineer",
+    "url": "https://job-boards.greenhouse.io/gusto/jobs/8193619",
+    "location": "Denver, CO - Hybrid",
+    "filter_reason": "no seniority indicator \u2014 included by default",
+    "first_seen": "2026-12-18T00:01:09.385079"
+  },
+  "5644821bd005e3b085b1b80cfe63a7b8": {
+    "company": "Carta",
+    "title": "Junior Paralegal, Compliance (Analyst)",
+    "url": "https://job-boards.greenhouse.io/carta/jobs/8231365003",
+    "location": "Hamilton, NJ; Seattle,WA",
+    "filter_reason": "title match: 'junior'",
+    "first_seen": "2026-12-18T00:01:20.001441"
   }
 }
