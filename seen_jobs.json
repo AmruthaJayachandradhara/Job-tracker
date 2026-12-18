@@ -59893,5 +59893,77 @@
     "location": "Tempe, US",
     "filter_reason": "no seniority indicator \u2014 included by default",
     "first_seen": "2026-12-18T18:30:46.472999"
+  },
+  "c06459ccc13a001380efc8204a133104": {
+    "company": "GitLab",
+    "title": "Community & Belonging Partner",
+    "url": "https://job-boards.greenhouse.io/gitlab/jobs/8974387002",
+    "location": "Remote",
+    "filter_reason": "no seniority indicator \u2014 included by default",
+    "first_seen": "2026-12-18T22:32:19.829557"
+  },
+  "076a4b674700398ef1b28d4ffbd3956c": {
+    "company": "GitLab",
+    "title": "Community & Belonging Partner",
+    "url": "https://job-boards.greenhouse.io/gitlab/jobs/8974434002",
+    "location": "Remote",
+    "filter_reason": "no seniority indicator \u2014 included by default",
+    "first_seen": "2026-12-18T22:32:19.829579"
+  },
+  "bf26ff4f60998e0f43ec1dbf6ccfc1aa": {
+    "company": "GitLab",
+    "title": "Community & Belonging Partner",
+    "url": "https://job-boards.greenhouse.io/gitlab/jobs/8976375002",
+    "location": "Remote",
+    "filter_reason": "no seniority indicator \u2014 included by default",
+    "first_seen": "2026-12-18T22:32:19.829588"
+  },
+  "e2e70ed3a75d36da0d12d7a98964a7b6": {
+    "company": "Tanium",
+    "title": "AI Data Scientist Intern - Summer 2027 ",
+    "url": "https://job-boards.greenhouse.io/tanium/jobs/8176472",
+    "location": "Durham, NC (Hybrid); Emeryville, CA (Hybrid)",
+    "filter_reason": "title match: 'intern'",
+    "first_seen": "2026-12-18T22:32:21.278811"
+  },
+  "d4dda87f124e32625a119ddc0c252228": {
+    "company": "Tanium",
+    "title": "Enterprise Services Engineer - Annapolis Junction, MD",
+    "url": "https://job-boards.greenhouse.io/tanium/jobs/8357099",
+    "location": "Annapolis Junction, MD",
+    "filter_reason": "no seniority indicator \u2014 included by default",
+    "first_seen": "2026-12-18T22:32:21.279053"
+  },
+  "8497ebc2c9fba328acaaade9034e5da9": {
+    "company": "Coinbase",
+    "title": "People Operations Associate Generalist",
+    "url": "https://www.coinbase.com/careers/positions/8501912?gh_jid=8501912",
+    "location": "Remote - USA",
+    "filter_reason": "title match: 'associate'",
+    "first_seen": "2026-12-18T22:32:26.091289"
+  },
+  "2e32c67681c67487df8b9ef44946a54a": {
+    "company": "EarnIn",
+    "title": "Marketing Engineer Contractor",
+    "url": "https://job-boards.greenhouse.io/earnin/jobs/8496599",
+    "location": "Bengaluru, India",
+    "filter_reason": "no seniority indicator \u2014 included by default",
+    "first_seen": "2026-12-18T22:32:27.979611"
+  },
+  "d7b61394114b765204476bce7d474555": {
+    "company": "Gusto",
+    "title": "Credit Operations Analyst",
+    "url": "https://job-boards.greenhouse.io/gusto/jobs/8477513",
+    "location": "Denver, CO - Hybrid",
+    "filter_reason": "no seniority indicator \u2014 included by default",
+    "first_seen": "2026-12-18T22:32:30.675207"
+  },
+  "0904b143389e14cb713b27e89a8aed75": {
+    "company": "Gusto",
+    "title": "Re-enablement & Recovery Specialist",
+    "url": "https://job-boards.greenhouse.io/gusto/jobs/8473736",
+    "location": "Denver, CO - Hybrid",
+    "filter_reason": "no seniority indicator \u2014 included by default",
+    "first_seen": "2026-12-18T22:32:30.675526"
   }
 }
