@@ -59885,5 +59885,13 @@
     "location": "Dublin",
     "filter_reason": "no seniority indicator \u2014 included by default",
     "first_seen": "2026-12-18T13:30:38.451320"
+  },
+  "101e171b72a4b2208ff9a3792e536dcf": {
+    "company": "Dialpad",
+    "title": "Account Executive, Mid-Market",
+    "url": "https://job-boards.greenhouse.io/dialpad/jobs/8985674002",
+    "location": "Tempe, US",
+    "filter_reason": "no seniority indicator \u2014 included by default",
+    "first_seen": "2026-12-18T18:30:46.472999"
   }
 }
