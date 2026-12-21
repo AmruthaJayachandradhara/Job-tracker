@@ -60005,5 +60005,45 @@
     "location": "Sydney Or Melbourne",
     "filter_reason": "no seniority indicator \u2014 included by default",
     "first_seen": "2026-12-21T08:05:04.347976"
+  },
+  "01fcd0cb7597f5aef60eddfac60becf9": {
+    "company": "Databricks",
+    "title": "Lakebase Sales Specialist, Benelux",
+    "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8569531002",
+    "location": "Amsterdam, Netherlands",
+    "filter_reason": "no seniority indicator \u2014 included by default",
+    "first_seen": "2026-12-21T18:23:30.466687"
+  },
+  "399b305a99f3d00cf6aec7cecd14e63c": {
+    "company": "GitLab",
+    "title": "Commercial Account Executive, Benelux",
+    "url": "https://job-boards.greenhouse.io/gitlab/jobs/8992693002",
+    "location": "Remote, Netherlands",
+    "filter_reason": "no seniority indicator \u2014 included by default",
+    "first_seen": "2026-12-21T18:23:35.769812"
+  },
+  "d6821ad15bf539c26b3769c19cfd225d": {
+    "company": "GitLab",
+    "title": "Strategic Account Executive Netherlands",
+    "url": "https://job-boards.greenhouse.io/gitlab/jobs/8860275002",
+    "location": "Remote, Netherlands",
+    "filter_reason": "no seniority indicator \u2014 included by default",
+    "first_seen": "2026-12-21T18:23:35.770673"
+  },
+  "683de04764dd21cf84957631fce7beda": {
+    "company": "Stripe",
+    "title": "Backend Engineer, Datalake",
+    "url": "https://stripe.com/jobs/search?gh_jid=8318745",
+    "location": "Dublin",
+    "filter_reason": "no seniority indicator \u2014 included by default",
+    "first_seen": "2026-12-21T18:23:44.762562"
+  },
+  "f15f9574934679ecfc531046df8b337e": {
+    "company": "Gusto",
+    "title": "Workplace Coordinator - Scottsdale",
+    "url": "https://job-boards.greenhouse.io/gusto/jobs/8496092",
+    "location": "Scottsdale, AZ - Hybrid",
+    "filter_reason": "no seniority indicator \u2014 included by default",
+    "first_seen": "2026-12-21T18:23:45.379117"
   }
 }
