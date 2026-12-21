@@ -59981,5 +59981,29 @@
     "location": "Denver, CO - Hybrid",
     "filter_reason": "no seniority indicator \u2014 included by default",
     "first_seen": "2026-12-19T01:47:19.327247"
+  },
+  "14e05e1d3ae273429fba658f81966ea4": {
+    "company": "Fivetran",
+    "title": "Systems Engineer II, R&D Business Systems",
+    "url": "https://www.fivetran.com/careers/job?gh_jid=8201478003",
+    "location": "Bengaluru, Karnataka, India, APAC",
+    "filter_reason": "no seniority indicator \u2014 included by default",
+    "first_seen": "2026-12-21T08:04:49.770126"
+  },
+  "7e5a1759ec86997b6e4853e19661c31b": {
+    "company": "Mercury",
+    "title": "Marketing Compliance Specialist",
+    "url": "https://job-boards.greenhouse.io/mercury/jobs/6292903004",
+    "location": "San Francisco, CA, New York, NY, Portland, OR, or Remote within Canada or United States",
+    "filter_reason": "no seniority indicator \u2014 included by default",
+    "first_seen": "2026-12-21T08:05:00.820807"
+  },
+  "e59361dd380f9157eace6282ccde7cf7": {
+    "company": "Stripe",
+    "title": "Account Executive, Strategic Accounts, Platforms",
+    "url": "https://stripe.com/jobs/search?gh_jid=8429423",
+    "location": "Sydney Or Melbourne",
+    "filter_reason": "no seniority indicator \u2014 included by default",
+    "first_seen": "2026-12-21T08:05:04.347976"
   }
 }
