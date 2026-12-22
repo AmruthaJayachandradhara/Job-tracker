@@ -60173,5 +60173,85 @@
     "location": "Dublin",
     "filter_reason": "no seniority indicator \u2014 included by default",
     "first_seen": "2026-12-22T16:19:12.754081"
+  },
+  "3f422e4206a514d2cd6b5d11e3610f35": {
+    "company": "Gumloop",
+    "title": "Enterprise Account Executive",
+    "url": "https://jobs.ashbyhq.com/Gumloop/49eefc9f-64dc-4712-b29f-3d3e88afbf8e",
+    "location": "San Francisco Office",
+    "filter_reason": "no seniority indicator \u2014 included by default",
+    "first_seen": "2026-12-22T21:43:53.683676"
+  },
+  "c13a1466a4bf5a425abf7ca860862de6": {
+    "company": "Braintrust",
+    "title": "Software Engineer, Client Infrastructure",
+    "url": "https://jobs.ashbyhq.com/Braintrust/6f10c118-8268-49ec-8ba6-80dc5adaa4f8",
+    "location": "Remote",
+    "filter_reason": "no seniority indicator \u2014 included by default",
+    "first_seen": "2026-12-22T21:43:54.236335"
+  },
+  "9d7ab8c6fdc03573051ffdd9ee135693": {
+    "company": "Fivetran",
+    "title": "Marketing Engineer, Paid Media",
+    "url": "https://www.fivetran.com/careers/job?gh_jid=8241816003",
+    "location": "USA - New York (dbt)",
+    "filter_reason": "no seniority indicator \u2014 included by default",
+    "first_seen": "2026-12-22T21:44:23.448390"
+  },
+  "7eff2f34e5e2c047dc316038daaaa654": {
+    "company": "Fivetran",
+    "title": "Marketing Engineer, Paid Media",
+    "url": "https://www.fivetran.com/careers/job?gh_jid=8241806003",
+    "location": "Denver, Colorado, United States, AMER",
+    "filter_reason": "no seniority indicator \u2014 included by default",
+    "first_seen": "2026-12-22T21:44:23.448408"
+  },
+  "a07aa51e24e0be4a578b38b7f0d4eabb": {
+    "company": "Fivetran",
+    "title": "Marketing Engineer, Paid Media",
+    "url": "https://www.fivetran.com/careers/job?gh_jid=8241809003",
+    "location": "USA - Austin",
+    "filter_reason": "no seniority indicator \u2014 included by default",
+    "first_seen": "2026-12-22T21:44:23.448417"
+  },
+  "34a2b1fd72ab9acb3d9906c5b016ca81": {
+    "company": "Fivetran",
+    "title": "Marketing Engineer, Paid Media",
+    "url": "https://www.fivetran.com/careers/job?gh_jid=8241811003",
+    "location": "USA - Philadelphia (dbt)",
+    "filter_reason": "no seniority indicator \u2014 included by default",
+    "first_seen": "2026-12-22T21:44:23.448424"
+  },
+  "e482a0a59c7e42b3fd0acc3f61bdb19b": {
+    "company": "Fivetran",
+    "title": "Marketing Engineer, Paid Media",
+    "url": "https://www.fivetran.com/careers/job?gh_jid=8241814003",
+    "location": "Oakland, California, United States",
+    "filter_reason": "no seniority indicator \u2014 included by default",
+    "first_seen": "2026-12-22T21:44:23.448432"
+  },
+  "ef421563af97c4ee5c73c928b7548c41": {
+    "company": "GitLab",
+    "title": "New Business Account Executive - East ",
+    "url": "https://job-boards.greenhouse.io/gitlab/jobs/8994171002",
+    "location": "Remote, United States",
+    "filter_reason": "no seniority indicator \u2014 included by default",
+    "first_seen": "2026-12-22T21:44:26.672314"
+  },
+  "00eed635222e64351846b36af0a729b7": {
+    "company": "GitLab",
+    "title": "New Business Account Executive - West",
+    "url": "https://job-boards.greenhouse.io/gitlab/jobs/8994161002",
+    "location": "Remote, United States",
+    "filter_reason": "no seniority indicator \u2014 included by default",
+    "first_seen": "2026-12-22T21:44:26.672330"
+  },
+  "94d4175e843b902bb9fa0cddc0e80206": {
+    "company": "Gusto",
+    "title": "AI Quality and Evals Analyst",
+    "url": "https://job-boards.greenhouse.io/gusto/jobs/8244953",
+    "location": "Atlanta, GA - Hybrid; Denver, CO - Hybrid; New York, NY - Hybrid; San Francisco, CA - Hybrid; Scottsdale, AZ - Hybrid; Toronto, ON - Hybrid",
+    "filter_reason": "no seniority indicator \u2014 included by default",
+    "first_seen": "2026-12-22T21:44:37.536009"
   }
 }
