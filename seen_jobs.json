@@ -60109,5 +60109,29 @@
     "location": "Mexico City",
     "filter_reason": "no seniority indicator \u2014 included by default",
     "first_seen": "2026-12-22T01:06:11.646408"
+  },
+  "e2652fc4ccf9a2a4155a5c78b5d12c37": {
+    "company": "Braintrust",
+    "title": "Software Engineer, Managed Agents",
+    "url": "https://jobs.ashbyhq.com/Braintrust/f6e3d758-736e-4c9a-9ae1-b0b6f3fbace8",
+    "location": "San Francisco",
+    "filter_reason": "no seniority indicator \u2014 included by default",
+    "first_seen": "2026-12-22T08:10:33.498494"
+  },
+  "048d46c86092dce7e543b228afbc9676": {
+    "company": "Stripe",
+    "title": "Account Executive, SMB (China Market)",
+    "url": "https://stripe.com/jobs/search?gh_jid=7893199",
+    "location": "Singapore",
+    "filter_reason": "no seniority indicator \u2014 included by default",
+    "first_seen": "2026-12-22T08:11:15.793612"
+  },
+  "c73a3f2fb3371aecd487c635c0acc8da": {
+    "company": "Stripe",
+    "title": "Account Executive, Startup (China Market)",
+    "url": "https://stripe.com/jobs/search?gh_jid=8462861",
+    "location": "Singapore",
+    "filter_reason": "no seniority indicator \u2014 included by default",
+    "first_seen": "2026-12-22T08:11:15.793717"
   }
 }
