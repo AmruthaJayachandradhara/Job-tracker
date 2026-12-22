@@ -60045,5 +60045,69 @@
     "location": "Scottsdale, AZ - Hybrid",
     "filter_reason": "no seniority indicator \u2014 included by default",
     "first_seen": "2026-12-21T18:23:45.379117"
+  },
+  "3f976615123ef85dbe30f948c63176b1": {
+    "company": "Braintrust",
+    "title": "Software Engineer, Managed Agents",
+    "url": "https://jobs.ashbyhq.com/Braintrust/0dd5a2cc-ad52-491a-a77a-777454ad12da",
+    "location": "San Francisco",
+    "filter_reason": "no seniority indicator \u2014 included by default",
+    "first_seen": "2026-12-22T01:05:29.210789"
+  },
+  "c421866380b7f4086e437ad9a529e7a4": {
+    "company": "Northwood Space",
+    "title": "People Partner",
+    "url": "https://jobs.ashbyhq.com/northwoodspace/e7e34d70-8d34-48f6-994c-73db935cf3ef",
+    "location": "Torrance, CA",
+    "filter_reason": "no seniority indicator \u2014 included by default",
+    "first_seen": "2026-12-22T01:05:37.789976"
+  },
+  "aa334240c60d6327a2544ba19f5a7175": {
+    "company": "Northwood Space",
+    "title": "People Operations Specialist",
+    "url": "https://jobs.ashbyhq.com/northwoodspace/b89df473-328f-4cea-ae18-f80f8ee18d77",
+    "location": "Torrance, CA",
+    "filter_reason": "no seniority indicator \u2014 included by default",
+    "first_seen": "2026-12-22T01:05:37.789992"
+  },
+  "e1dd6b667b819dcffb6dde888570363d": {
+    "company": "Encord",
+    "title": "Forward Deployed Software Engineer",
+    "url": "https://jobs.ashbyhq.com/encord/10efd95e-931a-4d0f-a7ed-1f034368af6a",
+    "location": "London",
+    "filter_reason": "no seniority indicator \u2014 included by default",
+    "first_seen": "2026-12-22T01:05:44.917352"
+  },
+  "404b3a248f6c7d5566afe14975d00048": {
+    "company": "Hex",
+    "title": "Sales Engineer, Commercial Mid-Market",
+    "url": "https://jobs.ashbyhq.com/hex/7aad1dab-bcc7-4b35-8cbe-7d9d6f19189e",
+    "location": "Remote - US",
+    "filter_reason": "no seniority indicator \u2014 included by default",
+    "first_seen": "2026-12-22T01:06:05.912705"
+  },
+  "f78349410beac27ac53aa96222422fde": {
+    "company": "Stripe",
+    "title": "Account Executive, Product - Buy Now Pay Later",
+    "url": "https://stripe.com/jobs/search?gh_jid=8498670",
+    "location": "Chicago",
+    "filter_reason": "no seniority indicator \u2014 included by default",
+    "first_seen": "2026-12-22T01:06:11.644846"
+  },
+  "5825f03d704a8e9080dde023d7d3d2fd": {
+    "company": "Stripe",
+    "title": "Deal and Contract Operations Specialist",
+    "url": "https://stripe.com/jobs/search?gh_jid=8486680",
+    "location": "SEA",
+    "filter_reason": "no seniority indicator \u2014 included by default",
+    "first_seen": "2026-12-22T01:06:11.645666"
+  },
+  "6df259bc3b0b044c1114b74af4ce0938": {
+    "company": "Stripe",
+    "title": "HR Operations Specialist (Centralized Operations)",
+    "url": "https://stripe.com/jobs/search?gh_jid=8474043",
+    "location": "Mexico City",
+    "filter_reason": "no seniority indicator \u2014 included by default",
+    "first_seen": "2026-12-22T01:06:11.646408"
   }
 }
