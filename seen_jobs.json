@@ -60269,5 +60269,21 @@
     "location": "Seattle, San Francisco, Remote",
     "filter_reason": "no seniority indicator \u2014 included by default",
     "first_seen": "2026-12-23T01:52:22.477387"
+  },
+  "a0643b52e293233afa76e413a083b95b": {
+    "company": "Dialpad",
+    "title": "Sales Account Executive II, SB",
+    "url": "https://job-boards.greenhouse.io/dialpad/jobs/8985669002",
+    "location": "Pasig City, Metro Manila, Philippines",
+    "filter_reason": "no seniority indicator \u2014 included by default",
+    "first_seen": "2026-12-23T16:06:32.629639"
+  },
+  "db6b966499da1b144ad3149fb2c443e2": {
+    "company": "Carta",
+    "title": " Paralegal, Compliance (Analyst)",
+    "url": "https://job-boards.greenhouse.io/carta/jobs/8242399003",
+    "location": "Hamilton, NJ; Seattle,WA",
+    "filter_reason": "no seniority indicator \u2014 included by default",
+    "first_seen": "2026-12-23T16:06:46.122122"
   }
 }
