@@ -60285,5 +60285,125 @@
     "location": "Hamilton, NJ; Seattle,WA",
     "filter_reason": "no seniority indicator \u2014 included by default",
     "first_seen": "2026-12-23T16:06:46.122122"
+  },
+  "3f5f3deccbc57e075e2e59033af1bd35": {
+    "company": "Doctronic",
+    "title": "Research Engineer, Post-Training",
+    "url": "https://jobs.ashbyhq.com/doctronic/e7263a6f-5529-4d02-8f3b-157ec1e57592",
+    "location": "New York City",
+    "filter_reason": "no seniority indicator \u2014 included by default",
+    "first_seen": "2026-12-23T21:42:19.453173"
+  },
+  "f6655671a1cc789802032c61946a0160": {
+    "company": "Profound",
+    "title": "GTM Ops Business Partner",
+    "url": "https://jobs.ashbyhq.com/Profound/0a5ed17a-c645-468c-b458-a2f3172d78cf",
+    "location": "New York, New York",
+    "filter_reason": "no seniority indicator \u2014 included by default",
+    "first_seen": "2026-12-23T21:42:25.937816"
+  },
+  "a71e94be066b3ccd5ccc764585bd9d9b": {
+    "company": "Profound",
+    "title": "GTM Ops Business Partner",
+    "url": "https://jobs.ashbyhq.com/Profound/e3a1d95b-3636-48af-b45c-51e887570258",
+    "location": "Remote",
+    "filter_reason": "no seniority indicator \u2014 included by default",
+    "first_seen": "2026-12-23T21:42:25.937858"
+  },
+  "ebeb3b48564d44ccf6e49c518c1c5e85": {
+    "company": "Databricks",
+    "title": "AI FDE (Forward Deployed Engineer), Master\u2019s/PhD New Grad (2027)",
+    "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8975456002",
+    "location": "New York City, New York; San Francisco, California",
+    "filter_reason": "title match: 'new grad'",
+    "first_seen": "2026-12-23T21:42:36.980080"
+  },
+  "d87243eb093e9a27841228d054b28f46": {
+    "company": "GitLab",
+    "title": "Engineering & Product Enablement Partner",
+    "url": "https://job-boards.greenhouse.io/gitlab/jobs/8998998002",
+    "location": "Remote",
+    "filter_reason": "no seniority indicator \u2014 included by default",
+    "first_seen": "2026-12-23T21:42:42.618762"
+  },
+  "0a65432546f01ae43e6b8a62f8828712": {
+    "company": "GitLab",
+    "title": "Enterprise Account Executive, Canada   ",
+    "url": "https://job-boards.greenhouse.io/gitlab/jobs/8993033002",
+    "location": "Remote, Canada",
+    "filter_reason": "no seniority indicator \u2014 included by default",
+    "first_seen": "2026-12-23T21:42:42.618781"
+  },
+  "5baaca1f4d2e8490637fe2d984b28320": {
+    "company": "GitLab",
+    "title": "Legal Counsel, Commercial",
+    "url": "https://job-boards.greenhouse.io/gitlab/jobs/8811842002",
+    "location": "Remote Ireland; Remote, United Kingdom",
+    "filter_reason": "no seniority indicator \u2014 included by default",
+    "first_seen": "2026-12-23T21:42:42.618894"
+  },
+  "abf229510b373dc816bb02963e85c784": {
+    "company": "GitLab",
+    "title": "Strategic Account Executive - Mid Atlantic",
+    "url": "https://job-boards.greenhouse.io/gitlab/jobs/8993055002",
+    "location": "Remote, United States",
+    "filter_reason": "no seniority indicator \u2014 included by default",
+    "first_seen": "2026-12-23T21:42:42.619649"
+  },
+  "3ecda120241f457fdd6c12ad799cc564": {
+    "company": "Tanium",
+    "title": "Quoting Operations Analyst",
+    "url": "https://job-boards.greenhouse.io/tanium/jobs/8510284",
+    "location": "Addison, TX (Hybrid); Bellevue, WA (Hybrid); Durham, NC (Hybrid); Reston, VA (Hybrid); Walnut Creek, CA (Hybrid)",
+    "filter_reason": "no seniority indicator \u2014 included by default",
+    "first_seen": "2026-12-23T21:42:43.968340"
+  },
+  "5cc39c60d80d5860e34382ceb72a5689": {
+    "company": "Stripe",
+    "title": "Account Executive, AI Startups - Grower",
+    "url": "https://stripe.com/jobs/search?gh_jid=8404665",
+    "location": "San Francisco",
+    "filter_reason": "no seniority indicator \u2014 included by default",
+    "first_seen": "2026-12-23T21:42:52.209828"
+  },
+  "5704df9dc447a87fa016aed9975acb4d": {
+    "company": "Stripe",
+    "title": "Enterprise Account Executive: Platforms (Hunter) - French Speaking ",
+    "url": "https://stripe.com/jobs/search?gh_jid=8485428",
+    "location": "Paris",
+    "filter_reason": "no seniority indicator \u2014 included by default",
+    "first_seen": "2026-12-23T21:42:52.212103"
+  },
+  "821600b282f198e5c981babcb152a316": {
+    "company": "Stripe",
+    "title": "Legal AI & Technology Partner",
+    "url": "https://stripe.com/jobs/search?gh_jid=8509491",
+    "location": "Chicago, IL",
+    "filter_reason": "no seniority indicator \u2014 included by default",
+    "first_seen": "2026-12-23T21:42:52.213191"
+  },
+  "5009fef230e8cf93df0c3cfda061bde2": {
+    "company": "Gusto",
+    "title": "Embedded Payroll Partner Support Specialist - Future Opportunities ",
+    "url": "https://job-boards.greenhouse.io/gusto/jobs/8512366",
+    "location": "Atlanta, GA - Hybrid; Denver, CO - Hybrid",
+    "filter_reason": "no seniority indicator \u2014 included by default",
+    "first_seen": "2026-12-23T21:42:52.900554"
+  },
+  "5b0430374db5dc2ba44289fdba1c8dab": {
+    "company": "Gusto",
+    "title": "Tax Resolution Advocate - Future Opportunities ",
+    "url": "https://job-boards.greenhouse.io/gusto/jobs/8512289",
+    "location": "Atlanta, GA - Hybrid; Denver, CO - Hybrid",
+    "filter_reason": "no seniority indicator \u2014 included by default",
+    "first_seen": "2026-12-23T21:42:52.901131"
+  },
+  "1e1d0e68d1475fdca6b38c597f332b8b": {
+    "company": "Carta",
+    "title": "Procurement Specialist",
+    "url": "https://job-boards.greenhouse.io/carta/jobs/8046183003",
+    "location": "Sandy, UT",
+    "filter_reason": "no seniority indicator \u2014 included by default",
+    "first_seen": "2026-12-23T21:42:54.034589"
   }
 }
