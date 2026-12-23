@@ -60253,5 +60253,21 @@
     "location": "Atlanta, GA - Hybrid; Denver, CO - Hybrid; New York, NY - Hybrid; San Francisco, CA - Hybrid; Scottsdale, AZ - Hybrid; Toronto, ON - Hybrid",
     "filter_reason": "no seniority indicator \u2014 included by default",
     "first_seen": "2026-12-22T21:44:37.536009"
+  },
+  "9261251548a4eacaceeb0f9399c7d7f8": {
+    "company": "Profound",
+    "title": "Strategic Operations, Data",
+    "url": "https://jobs.ashbyhq.com/Profound/a761d24d-9141-4a2a-9894-cf91d00c153f",
+    "location": "New York, New York",
+    "filter_reason": "no seniority indicator \u2014 included by default",
+    "first_seen": "2026-12-23T01:51:55.488200"
+  },
+  "d468be9bd9ce22cbd2b7aa1fbd7a7863": {
+    "company": "Stripe",
+    "title": "Forward-Deployed AI Accelerator (FDA)",
+    "url": "https://stripe.com/jobs/search?gh_jid=8506653",
+    "location": "Seattle, San Francisco, Remote",
+    "filter_reason": "no seniority indicator \u2014 included by default",
+    "first_seen": "2026-12-23T01:52:22.477387"
   }
 }
