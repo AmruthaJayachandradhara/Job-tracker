@@ -60429,5 +60429,45 @@
     "location": "Denver, CO - Hybrid; Scottsdale, AZ - Hybrid",
     "filter_reason": "no seniority indicator \u2014 included by default",
     "first_seen": "2026-12-24T02:03:22.296692"
+  },
+  "ec580da9d3190b98b328712313aea94c": {
+    "company": "Encord",
+    "title": "Commercial Counsel",
+    "url": "https://jobs.ashbyhq.com/encord/e91f7240-fa0e-4ceb-8def-0aa832755eac",
+    "location": "San Francisco",
+    "filter_reason": "no seniority indicator \u2014 included by default",
+    "first_seen": "2026-12-24T09:38:19.265680"
+  },
+  "81d1840b99d4b9e3085f35565b3a2bc6": {
+    "company": "Databricks",
+    "title": "Strategic Core Account Executive - Retail",
+    "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8928999002",
+    "location": "North Rhine-Westphalia, Germany",
+    "filter_reason": "no seniority indicator \u2014 included by default",
+    "first_seen": "2026-12-24T09:38:29.438771"
+  },
+  "83903174af9d314b94c8eaae8bea2c29": {
+    "company": "GitLab",
+    "title": "Public Sector Strategic Account Executive, Federal Civilian",
+    "url": "https://job-boards.greenhouse.io/gitlab/jobs/8987043002",
+    "location": "Remote, United States",
+    "filter_reason": "no seniority indicator \u2014 included by default",
+    "first_seen": "2026-12-24T09:38:35.302524"
+  },
+  "74516306355d9289872495a5a8d7a10c": {
+    "company": "GitLab",
+    "title": "Public Sector Strategic Account Executive, FSI",
+    "url": "https://job-boards.greenhouse.io/gitlab/jobs/8986983002",
+    "location": "Remote, United States",
+    "filter_reason": "no seniority indicator \u2014 included by default",
+    "first_seen": "2026-12-24T09:38:35.302543"
+  },
+  "74c3ea8879ec9afc74b440b1b380c3cd": {
+    "company": "GitLab",
+    "title": "Strategic Pursuits Account Executive, DACH",
+    "url": "https://job-boards.greenhouse.io/gitlab/jobs/8993714002",
+    "location": "Remote, Germany",
+    "filter_reason": "no seniority indicator \u2014 included by default",
+    "first_seen": "2026-12-24T09:38:35.303252"
   }
 }
