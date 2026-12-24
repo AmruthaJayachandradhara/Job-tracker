@@ -60469,5 +60469,21 @@
     "location": "Remote, Germany",
     "filter_reason": "no seniority indicator \u2014 included by default",
     "first_seen": "2026-12-24T09:38:35.303252"
+  },
+  "25520cb3f7c5d143dfb87dbde05e4cd1": {
+    "company": "Databricks",
+    "title": "Workday Integration Developer",
+    "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8998855002",
+    "location": "Bengaluru, India",
+    "filter_reason": "no seniority indicator \u2014 included by default",
+    "first_seen": "2026-12-24T16:55:28.189837"
+  },
+  "a03058a65dd5fe83d4ba0029278b9f44": {
+    "company": "GitLab",
+    "title": "New Business Account Executive - DACH",
+    "url": "https://job-boards.greenhouse.io/gitlab/jobs/8998729002",
+    "location": "Remote, Germany",
+    "filter_reason": "no seniority indicator \u2014 included by default",
+    "first_seen": "2026-12-24T16:55:34.275518"
   }
 }
