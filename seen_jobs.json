@@ -60405,5 +60405,29 @@
     "location": "Sandy, UT",
     "filter_reason": "no seniority indicator \u2014 included by default",
     "first_seen": "2026-12-23T21:42:54.034589"
+  },
+  "51ab8ad52b280792fc49ae20a78ce52c": {
+    "company": "Render",
+    "title": "GTM RecruiterRemote: United States",
+    "url": "https://jobs.ashbyhq.com/render/44c43364-3f66-48b1-a906-35356ff70a53",
+    "location": "See posting",
+    "filter_reason": "no seniority indicator \u2014 included by default",
+    "first_seen": "2026-12-24T02:02:39.090029"
+  },
+  "019b1a71a304eedfaab3c94a110ebe07": {
+    "company": "Gusto",
+    "title": "Benefits Support Advocate - Future Opportunities ",
+    "url": "https://job-boards.greenhouse.io/gusto/jobs/8512441",
+    "location": "Denver, CO - Hybrid; Scottsdale, AZ - Hybrid",
+    "filter_reason": "no seniority indicator \u2014 included by default",
+    "first_seen": "2026-12-24T02:03:22.296499"
+  },
+  "8e1d29be3bcddb8f1a0c2ccbee3de439": {
+    "company": "Gusto",
+    "title": "Licensed Benefits Advisor - Future Opportunities ",
+    "url": "https://job-boards.greenhouse.io/gusto/jobs/8512421",
+    "location": "Denver, CO - Hybrid; Scottsdale, AZ - Hybrid",
+    "filter_reason": "no seniority indicator \u2014 included by default",
+    "first_seen": "2026-12-24T02:03:22.296692"
   }
 }
