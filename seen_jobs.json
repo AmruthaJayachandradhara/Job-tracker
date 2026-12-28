@@ -60485,5 +60485,45 @@
     "location": "Remote, Germany",
     "filter_reason": "no seniority indicator \u2014 included by default",
     "first_seen": "2026-12-24T16:55:34.275518"
+  },
+  "b06b35bb0bdf2858c0dc04cbcad11e02": {
+    "company": "Profound",
+    "title": "Deal Strategy Associate, EMEA",
+    "url": "https://jobs.ashbyhq.com/Profound/1ed1ca56-ec35-4f46-811a-bd11bd5cb6d8",
+    "location": "London, England",
+    "filter_reason": "title match: 'associate'",
+    "first_seen": "2026-12-28T20:27:43.736844"
+  },
+  "bea4dc01674bdb5376caac765248028c": {
+    "company": "Databricks",
+    "title": "Enterprise Hunter Account Executive - Malaysia",
+    "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8910828002",
+    "location": "Singapore",
+    "filter_reason": "no seniority indicator \u2014 included by default",
+    "first_seen": "2026-12-28T20:27:55.405185"
+  },
+  "1b24e5da5ada3a1a0492c8b6332862f9": {
+    "company": "Databricks",
+    "title": "Enterprise Hunter Account Executive - Philippines ",
+    "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=7856268002",
+    "location": "Singapore",
+    "filter_reason": "no seniority indicator \u2014 included by default",
+    "first_seen": "2026-12-28T20:27:55.405221"
+  },
+  "b0f301a0ecac3f2cf157b8fe540d95fc": {
+    "company": "Stripe",
+    "title": "Deal Pricing Strategist",
+    "url": "https://stripe.com/jobs/search?gh_jid=8495249",
+    "location": "Singapore",
+    "filter_reason": "no seniority indicator \u2014 included by default",
+    "first_seen": "2026-12-28T20:28:10.429505"
+  },
+  "faac16990fa4a7c5024f5bb2b0bbcdf4": {
+    "company": "Stripe",
+    "title": "Deal Strategist",
+    "url": "https://stripe.com/jobs/search?gh_jid=8473601",
+    "location": "Singapore",
+    "filter_reason": "no seniority indicator \u2014 included by default",
+    "first_seen": "2026-12-28T20:28:10.429536"
   }
 }
