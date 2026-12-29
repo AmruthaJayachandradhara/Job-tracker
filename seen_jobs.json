@@ -60533,5 +60533,13 @@
     "location": "USA",
     "filter_reason": "no seniority indicator \u2014 included by default",
     "first_seen": "2026-12-29T03:18:30.098508"
+  },
+  "abcd50059cb4405c82f5d1fbed26999e": {
+    "company": "Braintrust",
+    "title": "Software Engineer, Brainstore",
+    "url": "https://jobs.ashbyhq.com/Braintrust/8b9cfa26-627f-442c-a358-783b0e4ef930",
+    "location": "San Francisco",
+    "filter_reason": "no seniority indicator \u2014 included by default",
+    "first_seen": "2026-12-29T11:49:59.262564"
   }
 }
