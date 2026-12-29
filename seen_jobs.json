@@ -60525,5 +60525,13 @@
     "location": "Singapore",
     "filter_reason": "no seniority indicator \u2014 included by default",
     "first_seen": "2026-12-28T20:28:10.429536"
+  },
+  "3d501db0a725f0c82d4fabd37fd52bd7": {
+    "company": "Doctronic",
+    "title": "Telemedicine Primary Care Physician (1099 Independent Contractor)",
+    "url": "https://jobs.ashbyhq.com/doctronic/1291b14f-59f2-480f-9173-756d95fa4131",
+    "location": "USA",
+    "filter_reason": "no seniority indicator \u2014 included by default",
+    "first_seen": "2026-12-29T03:18:30.098508"
   }
 }
