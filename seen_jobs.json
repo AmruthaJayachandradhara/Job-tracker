@@ -60557,5 +60557,21 @@
     "location": "United States",
     "filter_reason": "no seniority indicator \u2014 included by default",
     "first_seen": "2026-12-30T01:00:09.280588"
+  },
+  "17559f6d9153904675e27cc8f9474945": {
+    "company": "Northwood Space",
+    "title": "Recruiting Coordinator",
+    "url": "https://jobs.ashbyhq.com/northwoodspace/e43ab872-e513-46ef-af50-0037b8ce1259",
+    "location": "Torrance, CA",
+    "filter_reason": "no seniority indicator \u2014 included by default",
+    "first_seen": "2026-12-30T07:41:46.390277"
+  },
+  "ccbc0001c8be433c784a200ca3cdaf4f": {
+    "company": "Northwood Space",
+    "title": "Business Recruiter",
+    "url": "https://jobs.ashbyhq.com/northwoodspace/63fc6ddd-2f63-4203-b431-9ba60bca7962",
+    "location": "Torrance, CA",
+    "filter_reason": "no seniority indicator \u2014 included by default",
+    "first_seen": "2026-12-30T07:41:46.390365"
   }
 }
