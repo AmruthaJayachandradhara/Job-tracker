@@ -60541,5 +60541,21 @@
     "location": "San Francisco",
     "filter_reason": "no seniority indicator \u2014 included by default",
     "first_seen": "2026-12-29T11:49:59.262564"
+  },
+  "4bb12fd4d021baac237b2434f281731d": {
+    "company": "Profound",
+    "title": "Integrated Marketing, Global Campaigns",
+    "url": "https://jobs.ashbyhq.com/Profound/9d518c49-21c6-426e-a3c4-5dedbac81efa",
+    "location": "New York, New York",
+    "filter_reason": "no seniority indicator \u2014 included by default",
+    "first_seen": "2026-12-30T00:59:57.457384"
+  },
+  "ece6d0d0eeff5a676a7b12ab68ecf95c": {
+    "company": "Databricks",
+    "title": "Geo Core Account Executive- Sports Vertical",
+    "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8977382002",
+    "location": "United States",
+    "filter_reason": "no seniority indicator \u2014 included by default",
+    "first_seen": "2026-12-30T01:00:09.280588"
   }
 }
