@@ -60589,5 +60589,13 @@
     "location": "Seoul, South Korea",
     "filter_reason": "no seniority indicator \u2014 included by default",
     "first_seen": "2026-12-31T09:58:25.636974"
+  },
+  "404c567ee6e3f12c5aa3adcf4fb08b86": {
+    "company": "Fivetran",
+    "title": "People Systems Engineer, AI Transformation",
+    "url": "https://www.fivetran.com/careers/job?gh_jid=8204090003",
+    "location": "Oakland, California, United States",
+    "filter_reason": "no seniority indicator \u2014 included by default",
+    "first_seen": "2027-01-02T00:59:29.441428"
   }
 }
